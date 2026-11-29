@@ -128,6 +128,26 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
 .pick-spec,.pick-status{font-size:14px;opacity:.62}
 .pick-more{font-size:14.5px;opacity:.85}
 .pick-back{margin-top:2.2em}
+@media (max-width:1180px){.masonry{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.masonry{grid-template-columns:1fr}}
+
+/* ===== taste 统一悬停层 2026-11-29：卡 +2px / 图 1.03 / 下划线描绘 / 按钮两态 ===== */
+.m-card,.feat-card,.hs-card{transition:transform .45s ease,box-shadow .45s ease}
+@media (hover:hover) and (pointer:fine){
+.m-card:hover,.feat-card:hover,.hs-card:hover{transform:translateY(-2px)}
+.m-card:hover img,.feat-card:hover img,.hs-card:hover img{transform:scale(1.03)}
+.arc-card:hover{transform:rotate(0deg) translateY(-2px)}
+.nav-links a,.foot-links a{position:relative}
+.nav-links a::after,.foot-links a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
+.nav-links a:hover::after,.foot-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.chip-btn:active,.sub-form button:active,.term-chip:active{transform:translateY(1px)}
+}
+.band-fact{margin-top:14px;font-size:13px;letter-spacing:.22em;opacity:.65}
+.mc-date{font-size:12.5px;opacity:.5;letter-spacing:.14em;margin-top:4px}
+.col-moment{grid-column:1/-1;position:relative;margin:0;border-radius:2px;overflow:hidden}
+.col-moment img{width:100%;height:min(56vh,520px);object-fit:cover;display:block}
+.col-moment figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 26px 20px;background:linear-gradient(0deg,rgba(30,28,25,.55),transparent);color:#F7F2E7;font-family:var(--serif);font-size:clamp(17px,2vw,22px);letter-spacing:.14em}
+.pick-buy-slot{border:1px dashed rgba(43,42,40,.32);border-radius:2px;min-height:54px;margin-top:22px}
 </style>
 <link rel="alternate" hreflang="zh-CN" href="https://cnre.ccwu.cc/picks/baffle-box-duvet/">
 <link rel="alternate" hreflang="en" href="https://cnre.ccwu.cc/en/picks/baffle-box-duvet/">
@@ -189,8 +209,7 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
     <figure class="pick-fig"><img class="warm" src="/assets/picks/baffle-box-duvet.jpg" alt="纯白立衬方格羽绒被与两只蓬松的白枕头"></figure>
     <div class="pick-body">
       <p>羽绒被的方格有两种做法：一种是把两层布直接缝死，格子是画出来的；一种是立衬——格子之间竖着一圈布墙，留出高度，绒在格子里站得住、蓬得开。图里是后者。</p>
-      <p>立衬的好处是实在的：绒不跑偏、不堆积，盖久了也不会这儿一团那儿一片薄。纯白、无印花，配什么颜色的床品都不抢，酒店的白床看着高级，靠的也是这个干净劲儿。</p>
-      <p>挑的时候多看一眼边角：图上格距均匀、四角饱满，车线没有跳针的样子，工艺这一关先过了。</p>
+      <p>立衬的好处是实在的：绒不跑偏、不堆积，盖久了也不会这儿一团那儿一片薄。纯白、无印花，配什么颜色的床品都不抢，酒店的白床看着高级，靠的也是这个干净劲儿。挑的时候多看一眼边角：图上格距均匀、四角饱满，车线没有跳针的样子，工艺这一关先过了。</p>
       <h3>挑的时候看什么</h3>
       <ul>
         <li>认立衬：格子侧面有高度，不是两层布缝死的假格子</li>
@@ -198,6 +217,7 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
         <li>白被子配深色被套也不透色，面料密度要够</li>
       </ul>
       <p class="pick-spec">图上信息：立衬方格绗缝 · 纯白 · 图中配同色枕头两只。</p>
+      <div class="pick-buy-slot" role="note" aria-label="价格与购买入口预留位"></div>
       <p class="pick-status">状态：已入选 · 暂无购买链接——真用过、觉得好，才会补上购买入口。</p>
       <p class="pick-more">其他选物：<a href="/picks/tekla-down-duvet/">TEKLA 羽绒被芯 · 秋冬款</a> · <a href="/picks/leaf-soap/">叶纹手工皂 · 纸包</a> · <a href="/picks/harvest-organic-rice/">Harvest Organics 有机大米</a> · <a href="/picks/salami/">白霜萨拉米 · 风干肠</a></p>
       <p class="pick-back"><a href="/picks/">← 全部选物</a></p>
