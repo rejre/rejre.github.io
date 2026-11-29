@@ -83,13 +83,15 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .chip-btn:hover{border-color:var(--wood);color:var(--wood)}
 .chip-btn.active{background:var(--wood);border-color:var(--wood);color:#fff}
 /* masonry */
-.masonry{max-width:1560px;margin:0 auto;padding:26px clamp(18px,5vw,72px) 90px;columns:2;column-gap:clamp(20px,3vw,38px)}
-.m-card{break-inside:avoid;margin-bottom:clamp(20px,3vw,38px);background:var(--paper);border:1px solid rgba(43,42,40,.09);border-radius:2px;overflow:hidden;box-shadow:var(--shadow);transition:opacity .45s ease,transform .45s ease}
+.masonry{max-width:1560px;margin:0 auto;padding:26px clamp(18px,5vw,72px) 90px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,38px);align-items:stretch}
+.m-card{display:flex;background:var(--paper);border:1px solid rgba(43,42,40,.09);border-radius:2px;overflow:hidden;box-shadow:var(--shadow);transition:opacity .45s ease,transform .45s ease}
+.m-card>a{flex:1;display:flex;flex-direction:column}
+.m-card .mc-body{flex:1}
 .m-card.hide{display:none}
 .m-card .mc-img{overflow:hidden}
 .m-card img{width:100%;object-fit:cover;transition:transform 1.1s ease}
 .m-card:hover img{transform:scale(1.04)}
-.m-card .tall img{height:420px}.m-card .mid img{height:300px}.m-card .short img{height:230px}
+.m-card .mc-img img{height:260px}
 .mc-body{padding:20px 24px 24px}
 .mc-tags{display:flex;gap:10px;align-items:center;font-size:12.5px;letter-spacing:.16em;margin-bottom:8px}
 .mc-tag{padding:3px 10px;border-radius:2px;color:#fff;font-size:12px;letter-spacing:.18em;background:var(--wood)}
@@ -113,9 +115,29 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
 .socials svg{width:18px;height:18px;fill:var(--ink);transition:fill .3s}
 .socials a:hover svg{fill:var(--paper)}
 .foot-bottom{max-width:1560px;margin:0 auto;padding:26px clamp(18px,5vw,72px) 38px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;opacity:.6;letter-spacing:.14em;border-top:1px solid rgba(43,42,40,.1);margin-top:30px}
-@media (max-width:860px){.masonry{columns:1}.foot-grid{grid-template-columns:1fr}.nav-links a.hide-m{display:none}}
+@media (max-width:860px){.masonry{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}.nav-links a.hide-m{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-/* desktop proportions fix 2026-11-24 */@media (min-width:1024px){.mc-body p{font-size:15.5px}}@media (min-width:1280px){.masonry{columns:3}}
+/* desktop proportions fix 2026-11-24 */@media (min-width:1024px){.mc-body p{font-size:15.5px}}@media (min-width:1280px){.masonry{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1180px){.masonry{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.masonry{grid-template-columns:1fr}}
+
+/* ===== taste 统一悬停层 2026-11-29：卡 +2px / 图 1.03 / 下划线描绘 / 按钮两态 ===== */
+.m-card,.feat-card,.hs-card{transition:transform .45s ease,box-shadow .45s ease}
+@media (hover:hover) and (pointer:fine){
+.m-card:hover,.feat-card:hover,.hs-card:hover{transform:translateY(-2px)}
+.m-card:hover img,.feat-card:hover img,.hs-card:hover img{transform:scale(1.03)}
+.arc-card:hover{transform:rotate(0deg) translateY(-2px)}
+.nav-links a,.foot-links a{position:relative}
+.nav-links a::after,.foot-links a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
+.nav-links a:hover::after,.foot-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.chip-btn:active,.sub-form button:active,.term-chip:active{transform:translateY(1px)}
+}
+.band-fact{margin-top:14px;font-size:13px;letter-spacing:.22em;opacity:.65}
+.mc-date{font-size:12.5px;opacity:.5;letter-spacing:.14em;margin-top:4px}
+.col-moment{grid-column:1/-1;position:relative;margin:0;border-radius:2px;overflow:hidden}
+.col-moment img{width:100%;height:min(56vh,520px);object-fit:cover;display:block}
+.col-moment figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 26px 20px;background:linear-gradient(0deg,rgba(30,28,25,.55),transparent);color:#F7F2E7;font-family:var(--serif);font-size:clamp(17px,2vw,22px);letter-spacing:.14em}
+.pick-buy-slot{border:1px dashed rgba(43,42,40,.32);border-radius:2px;min-height:54px;margin-top:22px}
 </style>
 <link rel="alternate" hreflang="zh-CN" href="https://cnre.ccwu.cc/home/">
 <link rel="alternate" hreflang="en" href="https://cnre.ccwu.cc/en/home/">
@@ -165,12 +187,15 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
 </div>
 
 <main id="main">
-  <section class="band" aria-label="栏目头图">
+  {% assign colnotes = site.notes | where_exp: "n", "n.test != true" | where: "column", "home" %}
+{% assign colposts = site.data.posts | where: "column", "home" %}
+<section class="band" aria-label="栏目头图">
     <div class="band-in">
       <p class="crumb"><a href="/">首页</a> / 栏目 / 居家质感</p>
       <h1>居家质感</h1>
       <p class="band-en">Home &amp; Living · Column 02</p>
       <p class="band-line">光落在家里的样子。灯暖，被软，空气干净——屋子收拾妥帖了，日子也就妥帖了。</p>
+      <p class="band-fact">共 {{ colnotes.size | plus: colposts.size }} 篇 · 灯、被与原木</p>
     </div>
   </section>
 
@@ -193,19 +218,25 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
         <div class="mc-body">
           <div class="mc-tags"><span class="mc-tag">居家质感</span><span class="mc-kind">本季</span></div>
           <h2>{{ tt }}</h2>
+          {% if i.date %}<p class="mc-date">{{ i.date | date: "%Y.%m.%d" }}</p>{% endif %}
           <p>{{ ee }}</p>
         </div>
       </a>
     </article>
 {% endif %}{% endfor %}{% endif %}{% endfor %}
-{% for i in site.data.posts %}{% if i.column == "home" and i.archive %}
+<figure class="col-moment">
+      <img class="warm" src="/assets/img/home-07-1200.jpg" alt="大理石花器与玻璃球灯，立在大理石台面的边几上" loading="lazy">
+      <figcaption>屋子随节气换衣裳。</figcaption>
+    </figure>
+    {% for i in site.data.posts %}{% if i.column == "home" and i.archive %}
 {% assign tt = i.title %}{% assign ee = i.excerpt_col %}{% assign aa = i.cover_alt %}
     <article class="m-card" data-kind="archive">
       <a href="{{ i.url }}">
         <div class="mc-img {{ i.img_class | default: "mid" }}"><img class="warm" src="{{ i.cover }}"{% if i.cover_srcset %} srcset="{{ i.cover_srcset }}" sizes="{{ i.cover_sizes }}"{% endif %} alt="{{ aa }}" loading="lazy"></div>
         <div class="mc-body">
-          <div class="mc-tags"><span class="mc-tag">居家质感</span><span class="mc-kind">本季</span></div>
           <div class="mc-tags"><span class="mc-tag">居家质感</span><span class="mc-kind">旧站精选</span></div>
+          <h2>{{ tt }}</h2>
+          {% if i.date %}<p class="mc-date">{{ i.date | date: "%Y.%m.%d" }}</p>{% endif %}
           <p>{{ ee }}</p>
         </div>
       </a>
