@@ -207,7 +207,7 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
     <button type="button" class="chip-btn" data-filter="archive">旧站精选</button>
   </div>
 
-  <section class="masonry" id="masonry" aria-label="美食文章列表">
+  <section class="masonry" id="masonry" aria-label="风光文章列表">
 {% assign cnotes = site.notes | where_exp: "n", "n.test != true" | where: "column", "journey" %}
 {% assign cpool = cnotes | concat: site.data.posts %}
 {% assign cgroups = cpool | group_by_exp: "i", "i.date | date: '%Y-%m-%d'" | sort: "name" | reverse %}
