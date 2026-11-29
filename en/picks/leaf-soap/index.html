@@ -129,6 +129,26 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
 .pick-spec,.pick-status{font-size:14px;opacity:.62}
 .pick-more{font-size:14.5px;opacity:.85}
 .pick-back{margin-top:2.2em}
+@media (max-width:1180px){.masonry{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.masonry{grid-template-columns:1fr}}
+
+/* ===== taste 统一悬停层 2026-11-29：卡 +2px / 图 1.03 / 下划线描绘 / 按钮两态 ===== */
+.m-card,.feat-card,.hs-card{transition:transform .45s ease,box-shadow .45s ease}
+@media (hover:hover) and (pointer:fine){
+.m-card:hover,.feat-card:hover,.hs-card:hover{transform:translateY(-2px)}
+.m-card:hover img,.feat-card:hover img,.hs-card:hover img{transform:scale(1.03)}
+.arc-card:hover{transform:rotate(0deg) translateY(-2px)}
+.nav-links a,.foot-links a{position:relative}
+.nav-links a::after,.foot-links a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
+.nav-links a:hover::after,.foot-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.chip-btn:active,.sub-form button:active,.term-chip:active{transform:translateY(1px)}
+}
+.band-fact{margin-top:14px;font-size:13px;letter-spacing:.22em;opacity:.65}
+.mc-date{font-size:12.5px;opacity:.5;letter-spacing:.14em;margin-top:4px}
+.col-moment{grid-column:1/-1;position:relative;margin:0;border-radius:2px;overflow:hidden}
+.col-moment img{width:100%;height:min(56vh,520px);object-fit:cover;display:block}
+.col-moment figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 26px 20px;background:linear-gradient(0deg,rgba(30,28,25,.55),transparent);color:#F7F2E7;font-family:var(--serif);font-size:clamp(17px,2vw,22px);letter-spacing:.14em}
+.pick-buy-slot{border:1px dashed rgba(43,42,40,.32);border-radius:2px;min-height:54px;margin-top:22px}
 </style>
 <link rel="alternate" hreflang="zh-CN" href="https://cnre.ccwu.cc/picks/leaf-soap/">
 <link rel="alternate" hreflang="en" href="https://cnre.ccwu.cc/en/picks/leaf-soap/">
@@ -199,6 +219,7 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
         <li>Prefer paper wraps: no plastic piece left living on the counter</li>
       </ul>
       <p class="pick-spec">Shown: leaf embossing on bar and wrap · oval bar · paper packaging.</p>
+      <div class="pick-buy-slot" role="note" aria-label="Reserved slot for price and purchase link"></div>
       <p class="pick-status">Status: picked · no purchase link yet — one gets added only after the thing has been lived with and earned it.</p>
       <p class="pick-more">More picks：<a href="/en/picks/tekla-down-duvet/">TEKLA Down Duvet · Autumn/Winter</a> · <a href="/en/picks/baffle-box-duvet/">Baffle-Box Down Duvet</a> · <a href="/en/picks/harvest-organic-rice/">Harvest Organics Rice</a> · <a href="/en/picks/salami/">White-Bloom Salami</a></p>
       <p class="pick-back"><a href="/en/picks/">← All picks</a></p>
