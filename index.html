@@ -94,7 +94,7 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .menu-list .ml-line{font-size:14px;opacity:.6}
 .menu-foot{font-size:12.5px;opacity:.55;letter-spacing:.18em}
 /* ---------- hero ---------- */
-.hero{position:relative;height:min(100svh - 64px,696px);overflow:hidden}
+.hero{position:relative;height:calc(100svh - 64px);overflow:hidden}
 .hero-img-wrap{position:absolute;inset:0;overflow:hidden}
 .hero-img{width:100%;height:100%;object-fit:cover;animation:kenburns 26s ease-in-out infinite alternate}
 .hero-pic{position:absolute;inset:0;opacity:0;transition:opacity .55s ease;pointer-events:none}
@@ -108,12 +108,11 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .hero-shade{position:absolute;top:0;left:0;right:0;height:150px;background:linear-gradient(180deg,rgba(20,24,20,.62),rgba(20,24,20,0));pointer-events:none;z-index:3}
 .hero-shade-b{position:absolute;left:0;right:0;bottom:0;height:190px;background:linear-gradient(0deg,rgba(20,24,20,.55),rgba(20,24,20,0));pointer-events:none;z-index:3}
 .hero-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 62%,rgba(43,42,40,.18) 100%)}
-#motes{position:absolute;inset:0;pointer-events:none}
 .hero-center{position:absolute;top:72px;left:0;right:0;display:flex;justify-content:center;text-align:center;z-index:6}
-.hero-logo-card{background:color-mix(in srgb,var(--paper) 92%,transparent);border:1px solid rgba(43,42,40,.14);border-radius:2px;width:clamp(92px,12vw,176px);padding:18px 8px 14px;box-sizing:border-box;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:8px}
-.hero-logo-card img{width:clamp(52px,12.5vh,96px);height:clamp(52px,12.5vh,96px);object-fit:contain}
+.hero-logo-card{background:color-mix(in srgb,var(--paper) 92%,transparent);border:1px solid rgba(43,42,40,.14);border-radius:2px;width:clamp(108px,13.5vw,208px);padding:18px 8px 14px;box-sizing:border-box;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:8px}
+.hero-logo-card img{width:clamp(60px,14vh,112px);height:clamp(60px,14vh,112px);object-fit:contain}
 .hero-title{font-family:var(--serif);font-weight:700;line-height:1.14;color:var(--ink);margin:0}
-.hero-title .v-text{writing-mode:vertical-rl;font-family:"Noto Serif SC",var(--serif);font-weight:700;font-size:clamp(34px,9vh,68px);line-height:1.14;letter-spacing:.18em}
+.hero-title .v-text{writing-mode:vertical-rl;font-family:"Noto Serif SC",var(--serif);font-weight:700;font-size:clamp(38px,10.5vh,78px);line-height:1.14;letter-spacing:.18em}
 .hero-en{font-size:10px;letter-spacing:.32em;opacity:.65;text-transform:uppercase}
 .hero-seal{width:40px;height:40px;background:#B8432F;border-radius:2px;display:flex;align-items:center;justify-content:center;margin-top:2px}
 .hero-seal span{writing-mode:vertical-rl;font-family:"Noto Serif SC",var(--serif);font-weight:700;font-size:15px;line-height:1.05;letter-spacing:.05em;color:#fff}
@@ -122,6 +121,7 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .term-chip:hover{border-color:var(--season-accent)}
 .term-chip .t-name{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.3em}
 .term-chip .t-hou{font-size:13px;opacity:.7;letter-spacing:.12em}
+.term-chip .t-dates{font-size:12px;opacity:.55;letter-spacing:.14em}
 .term-chip .t-hint{font-size:11px;letter-spacing:.24em;color:var(--season-accent)}
 .hero-scroll{position:absolute;right:clamp(18px,4vw,54px);bottom:34px;z-index:5;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.34em;writing-mode:vertical-rl;opacity:.85}
 .hero-scroll .line{width:1px;height:64px;background:var(--ink);position:relative;overflow:hidden}
@@ -249,7 +249,7 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
   .hs-card{flex:none}
   .hs-card .hs-img{height:300px}
   .feat-big,.feat-side{grid-column:span 12}
-  .hero-title .v-text{font-size:clamp(34px,9vh,68px)}
+  .hero-title .v-text{font-size:clamp(34px,9.5vh,68px)}
   .foot-grid{grid-template-columns:1fr}
   .nav-links a.hide-m{display:none}
 }
@@ -282,6 +282,24 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
   .feat-even .feat-side{grid-template-rows:none}
   .feat-even .feat-side .fc-img{height:210px}
 }
+
+/* ===== taste 统一悬停层 2026-11-29：卡 +2px / 图 1.03 / 下划线描绘 / 按钮两态 ===== */
+.m-card,.feat-card,.hs-card{transition:transform .45s ease,box-shadow .45s ease}
+@media (hover:hover) and (pointer:fine){
+.m-card:hover,.feat-card:hover,.hs-card:hover{transform:translateY(-2px)}
+.m-card:hover img,.feat-card:hover img,.hs-card:hover img{transform:scale(1.03)}
+.arc-card:hover{transform:rotate(0deg) translateY(-2px)}
+.nav-links a,.foot-links a{position:relative}
+.nav-links a::after,.foot-links a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
+.nav-links a:hover::after,.foot-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.chip-btn:active,.sub-form button:active,.term-chip:active{transform:translateY(1px)}
+}
+.band-fact{margin-top:14px;font-size:13px;letter-spacing:.22em;opacity:.65}
+.mc-date{font-size:12.5px;opacity:.5;letter-spacing:.14em;margin-top:4px}
+.col-moment{grid-column:1/-1;position:relative;margin:0;border-radius:2px;overflow:hidden}
+.col-moment img{width:100%;height:min(56vh,520px);object-fit:cover;display:block}
+.col-moment figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 26px 20px;background:linear-gradient(0deg,rgba(30,28,25,.55),transparent);color:#F7F2E7;font-family:var(--serif);font-size:clamp(17px,2vw,22px);letter-spacing:.14em}
+.pick-buy-slot{border:1px dashed rgba(43,42,40,.32);border-radius:2px;min-height:54px;margin-top:22px}
 </style>
 <link rel="alternate" hreflang="zh-CN" href="https://cnre.ccwu.cc/">
 <link rel="alternate" hreflang="en" href="https://cnre.ccwu.cc/en/">
@@ -340,7 +358,6 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
       <div class="hero-veil"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-shade-b" aria-hidden="true"></div>
-      <canvas id="motes" aria-hidden="true"></canvas>
     </div>
     <div class="hero-meta"><span class="hero-fb" id="heroFallback" hidden>示意图</span></div>
     <div class="hero-center">
@@ -355,6 +372,7 @@ footer h4{font-size:13px;letter-spacing:.3em;margin-bottom:16px;color:var(--seas
       <button type="button" class="term-chip" id="termChip" aria-haspopup="dialog">
         <span class="t-name"><span id="termName">小雪</span></span><span class="t-fb" id="termFallback">示意图</span>
         <span class="t-hou">当前节气 · <span id="termHou">虹藏不见</span></span>
+        <span class="t-dates" id="termDates">11月22日 – 12月7日</span>
         <span class="t-hint">点击预览二十四节气</span>
       </button>
     </div>
@@ -663,6 +681,7 @@ function applyTerm(idx,hou){
   if(te){swapHero(te);preloadNeighbors(idx);}
   var tn=document.getElementById("termName"), th=document.getElementById("termHou");
   if(tn) tn.textContent=t.n; if(th) th.textContent=t.h[hou];
+  var td=document.getElementById("termDates"); if(td){var nx=TERMS[(idx+1)%TERMS.length]; td.textContent=t.m+"月"+t.d+"日 – "+nx.m+"月"+nx.d+"日";}
   var hse=document.getElementById("heroSeal"); if(hse) hse.textContent=t.n;
   var ft=document.getElementById("footTerm"), fh=document.getElementById("footHou");
   if(ft) ft.textContent=t.n; if(fh) fh.textContent=t.h[hou];
@@ -753,28 +772,6 @@ document.querySelectorAll('a[href^="/"]').forEach(function(a){
 window.addEventListener("pageshow",function(){ink.classList.remove("go");});
 
 
-/* ============ 热气 / 光斑粒子 ============ */
-var canvas=document.getElementById("motes");
-if(canvas && !reduced){
-  var ctx=canvas.getContext("2d"), W=0,H=0, parts=[];
-  function size(){W=canvas.width=canvas.offsetWidth;H=canvas.height=canvas.offsetHeight;}
-  size(); window.addEventListener("resize",size);
-  for(var i=0;i<26;i++) parts.push({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.9,s:.00022+Math.random()*.0005,ph:Math.random()*6.28});
-  (function draw(t){
-    if(!document.hidden){
-      ctx.clearRect(0,0,W,H);
-      parts.forEach(function(p){
-        p.y-=p.s; if(p.y<-.02){p.y=1.02;p.x=Math.random();}
-        var x=(p.x+Math.sin(t*.0004+p.ph)*.008)*W, y=p.y*H;
-        var g=ctx.createRadialGradient(x,y,0,x,y,p.r*7);
-        g.addColorStop(0,"rgba(255,250,235,.5)"); g.addColorStop(1,"rgba(255,250,235,0)");
-        ctx.fillStyle=g; ctx.beginPath(); ctx.arc(x,y,p.r*7,0,6.29); ctx.fill();
-      });
-    }
-    requestAnimationFrame(draw);
-  })(0);
-}
-
 /* ============ Lenis 平滑滚动 + GSAP 动效 ============ */
 var PIN_OK=window.matchMedia("(min-width:861px) and (hover:hover) and (pointer:fine)").matches;
 if(!PIN_OK||typeof gsap==="undefined"){
@@ -800,20 +797,7 @@ if(!reduced && typeof gsap!=="undefined"){
     gsap.to("#prologueText .ch,#prologueText2 .ch",{opacity:1,stagger:.06,ease:"none",
       scrollTrigger:{trigger:".prologue",start:"top 78%",end:"top 22%",scrub:.6}});
   }
-  /* 栏目行：静态居中排布（2026-11-23 改版，不再竖滚转横移），仅保留下方卡片图片视差 */
-  if(PIN_OK){
-    /* 卡片图片视差 */
-    document.querySelectorAll(".hs-card").forEach(function(card){
-      var img=card.querySelector("img");
-      card.addEventListener("mousemove",function(e){
-        var r=card.getBoundingClientRect();
-        var dx=(e.clientX-r.left)/r.width-.5, dy=(e.clientY-r.top)/r.height-.5;
-        img.style.transform="scale(1.06) translate("+(dx*-10)+"px,"+(dy*-8)+"px)";
-      });
-      card.addEventListener("mouseleave",function(){img.style.transform="";});
-    });
-  }
-  /* 通用淡入 */
+  /* 栏目行：静态居中排布（2026-11-23 改版，不再竖滚转横移），仅保留通用淡入 *//* 通用淡入 */
   gsap.utils.toArray(".feat-card,.sec-head,.arc-card").forEach(function(el){
     gsap.from(el,{y:34,opacity:0,duration:.9,ease:"power3.out",
       scrollTrigger:{trigger:el,start:"top 88%"}});
@@ -856,11 +840,14 @@ if(at){
 (function(){
   var POOLS={"food": [{"s": "/assets/img/food-08-1200.webp", "x": "/assets/img/food-08-480.webp 480w, /assets/img/food-08-800.webp 800w, /assets/img/food-08-1200.webp 1200w", "a": "白瓷碗盛着肉末土豆炖菜，豌豆与葱花翠绿鲜亮"}, {"s": "/assets/img/legacy/food-1.jpg", "x": "", "a": "一碗清汤卧在亚麻布上，热气袅袅"}, {"s": "/assets/img/legacy/food-3.jpg", "x": "", "a": "一饭一菜的便当：白米饭、鱼片与时蔬"}, {"s": "/assets/img/legacy/food-2.jpg", "x": "", "a": "一碗铺着大块切片肉与葱花的热汤"}, {"s": "/assets/img/food-02-1200.webp", "x": "", "a": "粗陶碗里盛着炖到入味的根茎菜，汤汁浓亮"}, {"s": "/assets/uploads/1795539289866.jpg", "x": "", "a": "治愈美食栏目文章配图"}, {"s": "/assets/uploads/meal-fish-1.jpg", "x": "", "a": "一鱼一蔬一碗饭：清蒸鱼片、蒜蓉西兰花苔与白米饭"}], "home": [{"s": "/assets/img/home-06-1200.webp", "x": "", "a": "晨光透过花纱帘，洒在地毯上"}, {"s": "/assets/img/home-04-1200.webp", "x": "/assets/img/home-04-480.webp 480w, /assets/img/home-04-800.webp 800w, /assets/img/home-04-1200.webp 1200w", "a": "陶土瓶罐立在壁龛墙边，光线柔和"}, {"s": "/assets/img/legacy/posts-beanie-warmth-1.jpg", "x": "", "a": "米白粗针针织帽"}, {"s": "/assets/img/home-01-1200.webp", "x": "", "a": "揉皱的亚麻床品特写，纹理柔软"}, {"s": "/assets/img/home-05-1200.webp", "x": "", "a": "棕色针织毯搭在沙发上，旁边放着一只马克杯"}, {"s": "/assets/img/legacy/posts-memory-pillow-1.jpg", "x": "", "a": "记忆枕"}, {"s": "/assets/img/legacy/home-3.jpg", "x": "", "a": "盘坐冥想的雕塑，光影柔和"}, {"s": "/assets/img/legacy/home-1.jpg", "x": "", "a": "原木床品与灰蓝床旗，床头两侧亮着暖黄的灯"}, {"s": "/assets/img/legacy/home-2.jpg", "x": "", "a": "白纱窗帘与暖光的安静居室一角"}, {"s": "/assets/uploads/fbfb329a03db5825086017a70a929650%20(1).jpg", "x": "", "a": "居家质感栏目文章配图"}, {"s": "/assets/uploads/winter-warm-bedroom.jpg", "x": "", "a": "米白与原木色的冬日卧室，落地窗透进柔光，窗边两张单椅"}, {"s": "/assets/uploads/quiet-wood-bedroom.jpg", "x": "", "a": "浅原木与米白色的卧室，床品点缀蓝灰靠枕与床尾巾，窗边一张浅灰单椅"}], "journey": [{"s": "/assets/img/journey-02-1200.webp", "x": "/assets/img/journey-02-480.webp 480w, /assets/img/journey-02-800.webp 800w, /assets/img/journey-02-1200.webp 1200w", "a": "白墙中式庭院，石桌上置着太湖石盆景"}, {"s": "/assets/img/legacy/journey-1.jpg", "x": "", "a": "远山草甸上的白色屋舍"}, {"s": "/assets/img/legacy/journey-2.jpg", "x": "", "a": "青山脚下的白墙小院，门窗透着暖光，门前是石板铺地"}, {"s": "/assets/img/legacy/journey-3.jpg", "x": "", "a": "青瓦松影下的石板小径与院落"}, {"s": "/assets/img/shenzhen-civic-night-1.jpg", "x": "", "a": "深圳市民中心夜景，弧形大屋顶覆着暖金色的光"}, {"s": "/assets/img/shenzhen-apec-1.jpg", "x": "", "a": "莲花山顶望福田中心区，市民中心与平安金融中心同框，前景簕杜鹃盛开"}, {"s": "/assets/uploads/forest-white-cottage.jpg", "x": "", "a": "林间草坪上的小白屋，白墙木门，窗下花箱绿意正盛"}, {"s": "/assets/uploads/shenzhen-hotel-4.jpg", "x": "", "a": "深圳酒店客房，原木与米白，窗边卡座配橘色靠垫"}, {"s": "/assets/uploads/wutongshan-2.jpg", "x": "", "a": "梧桐山顶巨石刻着「鹏城第一峰」，登山人在石前拍照"}, {"s": "/assets/uploads/ngongping-6.jpg", "x": "", "a": "香港天坛大佛近景，青铜像身坐在台阶尽头"}, {"s": "/assets/uploads/clouds-cover.jpg", "x": "", "a": "仰望天坛大佛，青铜像身立在蓝天白云之下"}], "picks": [{"s": "/assets/picks/tekla-down-duvet.jpg", "x": "", "a": "TEKLA 本白色羽绒被芯，蓬松地堆在床上"}, {"s": "/assets/picks/baffle-box-duvet.jpg", "x": "", "a": "纯白立衬方格羽绒被与两只白枕头"}, {"s": "/assets/picks/leaf-soap.jpg", "x": "", "a": "叶纹手工皂与同纹纸包，放在浅色石材台面上"}, {"s": "/assets/picks/harvest-organic-rice.jpg", "x": "", "a": "Harvest Organics 有机大米包装袋，带透明视窗"}, {"s": "/assets/picks/salami.jpg", "x": "", "a": "一根裹着白霜的萨拉米放在木盘上，切面红白相间"}]};
   var slot=Math.floor((Date.now()+8*3600*1000)/43200000);
+  function norm(s){return s.split("?")[0].replace(/-\d+(?=\.(webp|jpg|jpeg|png)$)/,"");}
   document.querySelectorAll(".hs-card img[data-pool]").forEach(function(img){
     var pool=POOLS[img.getAttribute("data-pool")];
     if(!pool||pool.length<2) return;
-    var it=pool[slot%pool.length];
-    if(!it||it.s===img.getAttribute("src")) return;
+    var used={}; document.querySelectorAll(".feat-card img").forEach(function(fi){var s=fi.getAttribute("src"); if(s) used[norm(s)]=1;});
+    var it=null;
+    for(var k=0;k<pool.length;k++){var cand=pool[(slot+k)%pool.length]; if(cand.s!==img.getAttribute("src") && !used[norm(cand.s)]){it=cand;break;}}
+    if(!it) return;
     img.style.transition="opacity .6s ease";
     var pre=new Image();
     pre.onload=function(){
