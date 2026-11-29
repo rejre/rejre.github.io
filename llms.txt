@@ -1,0 +1,37 @@
+# 风物志 Fengwuzhi
+
+> 风物志（Fengwuzhi）是由 Belfort 主理的生活方式手记站，随二十四节气更新页面气质与当季内容。设有三个手记栏目——治愈美食、居家质感、远方风光，记录吃食、居所与远行；另设「风物选物」栏目，写站长看中的日用好物与挑选眼光（暂无购买链接）。本站有简体中文与英文两版。
+
+## 手记栏目
+
+- [风物志首页](https://cnre.ccwu.cc/)：随节气换肤的首页，本季精选与各栏目入口
+- [治愈美食](https://cnre.ccwu.cc/food/)：热气里的人间，汤、饭与灶台的手记
+- [居家质感](https://cnre.ccwu.cc/home/)：光落在家里的样子，居所布置与寝具、家用品挑选
+- [远方风光](https://cnre.ccwu.cc/journey/)：路上的几场雾，远行与风景手记
+- [全部文章](https://cnre.ccwu.cc/posts/)：历篇手记存档列表
+- [手记 Notes](https://cnre.ccwu.cc/notes/)：按日期发布的手记列表
+- [二十四节气](https://cnre.ccwu.cc/solar-terms/)：节气页索引，站面随节气而变
+- [关于风物志](https://cnre.ccwu.cc/about/)：站长 Belfort 与本站说明
+
+## 风物选物
+
+- [风物选物列表](https://cnre.ccwu.cc/picks/)：5 件日用好物的选物清单与挑选眼光
+- [TEKLA 羽绒被芯 · 秋冬款](https://cnre.ccwu.cc/picks/tekla-down-duvet/)：看蓬松与回弹挑被芯
+- [立衬方格羽绒被](https://cnre.ccwu.cc/picks/baffle-box-duvet/)：立衬布墙让绒蓬得开的方格羽绒被
+- [叶纹手工皂 · 纸包](https://cnre.ccwu.cc/picks/leaf-soap/)：皂体与纸包都压着叶纹的手工皂
+- [Harvest Organics 有机大米](https://cnre.ccwu.cc/picks/harvest-organic-rice/)：包装带透明窗、先看米粒再决定的有机大米
+- [白霜萨拉米 · 风干肠](https://cnre.ccwu.cc/picks/salami/)：看切面红白分布挑的白霜风干萨拉米
+
+## English
+
+- [Fengwuzhi Home](https://cnre.ccwu.cc/en/)：Seasonal journal home, featured notes and column entries
+- [Healing Food](https://cnre.ccwu.cc/en/food/)：Comfort food notes — soups, rice and the stove
+- [Home & Texture](https://cnre.ccwu.cc/en/home/)：Calm rooms, bedding and household picks
+- [Distant Views](https://cnre.ccwu.cc/en/journey/)：Slow travel and scenery notes
+- [Curated Picks](https://cnre.ccwu.cc/en/picks/)：Five everyday goods chosen by the keeper's eye
+- [TEKLA Down Duvet · Autumn/Winter](https://cnre.ccwu.cc/en/picks/tekla-down-duvet/)：Judging a duvet by loft and spring-back
+- [Baffle-Box Down Duvet](https://cnre.ccwu.cc/en/picks/baffle-box-duvet/)：Baffle-box walls let the down stand and loft
+- [Leaf-Embossed Handmade Soap](https://cnre.ccwu.cc/en/picks/leaf-soap/)：An oval soap and its paper wrap, both pressed with a leaf
+- [Harvest Organics Rice](https://cnre.ccwu.cc/en/picks/harvest-organic-rice/)：A clear window in the pack — judge the grain first
+- [White-Bloom Salami](https://cnre.ccwu.cc/en/picks/salami/)：Judging a salami by its cut face
+- [About Fengwuzhi](https://cnre.ccwu.cc/en/about/)：About the keeper Belfort and this journal
