@@ -341,6 +341,14 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
 <meta name="twitter:description" content="风物志是一本随二十四节气变化的数字手账，设治愈美食、居家质感、远方风光、风物选物四个栏目：记录一碗汤、一盏灯、一段山路里的美好事物，也记录每个节气当令的吃食、居所与风景，随季节慢慢翻页。">
 <meta name="twitter:image" content="https://cnre.ccwu.cc/assets/img/og/index.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "风物志", "url": "https://cnre.ccwu.cc/"}, {"@type": "Organization", "name": "风物志", "url": "https://cnre.ccwu.cc/", "logo": "https://cnre.ccwu.cc/assets/logo.png", "sameAs": ["https://www.youtube.com/@fengwuzhi", "https://x.com/cnre", "https://www.instagram.com/waldenzh", "https://www.xiaohongshu.com/user/profile/66c01e45000000001d020746"]}]}</script>
+
+<style>
+/* ===== gemini-round 批次4：动效与无障碍 ===== */
+:focus-visible{outline:2px solid #9C6B4E;outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到正文</a>
@@ -834,10 +842,7 @@ if(!reduced && typeof gsap!=="undefined"){
       scrollTrigger:{trigger:".prologue",start:"top 78%",end:"top 22%",scrub:.6}});
   }
   /* 栏目行：静态居中排布（2026-11-23 改版，不再竖滚转横移），仅保留通用淡入 *//* 通用淡入 */
-  gsap.utils.toArray(".feat-card,.sec-head,.arc-card").forEach(function(el){
-    gsap.from(el,{y:34,opacity:0,duration:.9,ease:"power3.out",
-      scrollTrigger:{trigger:el,start:"top 88%"}});
-  });
+  /* gemini-round 批次4：逐节滚动淡入已移除（保留序章逐字 scrub，服从 reduced-motion） */
 }
 
 /* ============ 档案柜拖拽 ============ */
