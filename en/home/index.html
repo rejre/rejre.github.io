@@ -82,6 +82,19 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .chip-btn{min-height:33px;padding:6.8px 18px;border:1px solid rgba(43,42,40,.3);border-radius:749.2px;font-size:10.9px;letter-spacing:.18em;transition:all .3s}
 .chip-btn:hover{border-color:var(--wood);color:var(--wood)}
 .chip-btn.active{background:var(--wood);border-color:var(--wood);color:#fff}
+
+/* ===== gemini-round 批次2：本栏目录 ===== */
+.col-index{max-width:1170px;margin:0 auto;padding:22.5px clamp(13.5px,5vw,54px) 0}
+.col-index .ci-head{display:flex;align-items:baseline;gap:12px;margin-bottom:10.5px}
+.col-index .ci-head .zh{font-family:var(--serif);font-size:16.5px;font-weight:600;letter-spacing:.2em}
+.col-index .ci-head .en{font-size:8.6px;letter-spacing:.42em;opacity:.5;text-transform:uppercase}
+.ci-list{list-style:none;counter-reset:ci;columns:2;column-gap:clamp(18px,4vw,45px);border-top:1px solid rgba(43,42,40,.14)}
+.ci-list li{counter-increment:ci;border-bottom:1px solid rgba(43,42,40,.14);break-inside:avoid}
+.ci-list a{display:flex;gap:10.5px;align-items:baseline;padding:9px 3px;color:inherit;text-decoration:none;font-size:12px;letter-spacing:.06em;transition:padding-left .3s ease}
+.ci-list a:hover{padding-left:9px}
+.ci-list a::before{content:counter(ci,decimal-leading-zero);font-size:9.8px;opacity:.45;font-family:var(--serif)}
+@media (max-width:640px){.ci-list{columns:1}}
+
 /* masonry */
 .masonry{max-width:1170px;margin:0 auto;padding:19.5px clamp(13.5px,5vw,54px) 67.5px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(15px,3vw,28.5px);align-items:stretch}
 .m-card{display:flex;background:var(--paper);border:1px solid rgba(43,42,40,.09);border-radius:1.5px;overflow:hidden;box-shadow:var(--shadow);transition:opacity .45s ease,transform .45s ease}
@@ -207,7 +220,8 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
     <button type="button" class="chip-btn" data-filter="archive">From the archive</button>
   </div>
 
-  <section class="masonry" id="masonry" aria-label="Article list">
+  <nav class="col-index" aria-label="Column index"><div class="ci-head"><span class="zh">In this column</span><span class="en">Index</span></div><ol class="ci-list">{% for i in site.data.posts %}{% if i.column == "home" %}<li><a href="{{ i.url }}">{{ i.title }}</a></li>{% endif %}{% endfor %}{% for n in site.notes %}{% if n.column == "home" and n.test != true %}<li><a href="{{ n.url }}">{{ n.title }}</a></li>{% endif %}{% endfor %}</ol></nav>
+<section class="masonry" id="masonry" aria-label="Article list">
 {% assign cnotes = site.notes | where_exp: "n", "n.test != true" | where: "column", "home" %}
 {% assign cpool = cnotes | concat: site.data.posts %}
 {% assign cgroups = cpool | group_by_exp: "i", "i.date | date: '%Y-%m-%d'" | sort: "name" | reverse %}
