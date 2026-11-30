@@ -149,6 +149,17 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
 {% unless page.is_index %}<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": {{ page.title | jsonify }}, "author": {"@type": "Person", "name": "Belfort", "url": "https://cnre.ccwu.cc/about/"}, {% if page.cover %}"image": ["https://cnre.ccwu.cc{{ page.cover }}"], {% endif %}"mainEntityOfPage": "https://cnre.ccwu.cc{{ page.url }}", "datePublished": "{{ page.date | date: '%Y-%m-%d' }}", "dateModified": "{{ page.date | date: '%Y-%m-%d' }}"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "风物志", "item": "https://cnre.ccwu.cc/"}, {"@type": "ListItem", "position": 2, "name": {{ col_name | jsonify }}, "item": "https://cnre.ccwu.cc{{ col_url }}"}, {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "https://cnre.ccwu.cc{{ page.url }}"}]}</script>{% endunless %}
 
+<style>
+/* ===== gemini-round 批次3：风物档案 + 长文阅读 ===== */
+.fw-archive{margin:21px 0 7.5px;border:1px solid rgba(43,42,40,.16);border-left:2.5px solid #9C6B4E;padding:13.5px 16.5px;background:rgba(43,42,40,.03)}
+.fw-archive .fwa-head{font-family:var(--serif);font-size:12.8px;font-weight:600;letter-spacing:.24em;margin-bottom:9px}
+.fw-archive .fwa-head .en{font-size:8.2px;letter-spacing:.34em;opacity:.5;font-weight:400}
+.fw-archive .fwa-row{display:flex;gap:13.5px;padding:3.8px 0;font-size:11.2px;line-height:1.7}
+.fw-archive .fwa-row dt{flex:0 0 66px;opacity:.55;letter-spacing:.14em}
+.fw-archive .fwa-row dd{margin:0}
+.art-body h2{font-family:var(--serif);font-size:16.5px;font-weight:600;letter-spacing:.1em;line-height:1.6;margin:2em 0 .7em}
+.art-body h3{font-family:var(--serif);font-size:14.2px;font-weight:600;letter-spacing:.08em;margin:1.7em 0 .6em}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到正文</a>
@@ -188,6 +199,7 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
       {% if page.is_index %}<span class="chip">站长手记</span>{% else %}<span class="chip">{{ col_name }}</span>{% endif %}
       <h1>{{ page.title }}</h1>
       <div class="meta">{% if page.is_index %}站长手记 · 风物志{% else %}{{ page.date | date: "%Y.%m.%d" }} · 风物志{% endif %} · 当前节气 <span id="headTerm">小雪</span></div>
+{% unless page.is_index %}<dl class="fw-archive" aria-label="风物档案"><div class="fwa-head">风物档案 <span class="en">FENGWUZHI ARCHIVE</span></div><div class="fwa-row"><dt>栏目</dt><dd>{{ col_name }}</dd></div><div class="fwa-row"><dt>日期</dt><dd>{{ page.date | date: "%Y.%m.%d" }}</dd></div><div class="fwa-row"><dt>风物</dt><dd>{{ page.title }}</dd></div><div class="fwa-row"><dt>坐标 · 时令</dt><dd>待站长补写</dd></div></dl>{% endunless %}
     </div>
 
     <div class="art-body">
