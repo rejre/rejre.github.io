@@ -162,6 +162,29 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .sec-head .sec-no{font-size:9.8px;letter-spacing:.3em;color:var(--season-accent)}
 .sec-head h2{font-family:var(--serif);font-size:clamp(15.8px,2.6vw,24.8px);font-weight:600;letter-spacing:.16em}
 .sec-head .sec-en{font-size:8.6px;letter-spacing:.32em;opacity:.5;text-transform:uppercase}
+
+/* ===== gemini-round 批次2：索引目录 + 横向画廊 ===== */
+.fw-index{max-width:1170px;margin:0 auto;padding:0 clamp(13.5px,5vw,54px)}
+.fw-index .fi-head{display:flex;align-items:baseline;gap:12px;margin-bottom:15px}
+.fw-index .fi-head h2{font-family:var(--serif);font-size:clamp(19px,3vw,27px);font-weight:600;letter-spacing:.14em}
+.fw-index .fi-head .en{font-size:9px;letter-spacing:.42em;opacity:.5;text-transform:uppercase}
+.fi-list{list-style:none;border-top:1px solid rgba(43,42,40,.14)}
+.fi-list li{border-bottom:1px solid rgba(43,42,40,.14)}
+.fi-list li:nth-child(even) a{padding-left:clamp(18px,4vw,45px)}
+.fi-list a{display:flex;align-items:baseline;gap:15px;padding:13.5px 3px;text-decoration:none;color:inherit;transition:padding-left .3s ease}
+.fi-list a:hover{padding-left:12px}
+.fi-list .fi-no{font-family:var(--serif);font-size:12px;opacity:.45;letter-spacing:.1em}
+.fi-list .fi-name{font-family:var(--serif);font-size:clamp(15px,2.4vw,19.5px);font-weight:600;letter-spacing:.18em}
+.fi-list .fi-count{margin-left:auto;font-size:10.5px;letter-spacing:.2em;opacity:.55;white-space:nowrap}
+.fw-gallery{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:19.5px clamp(13.5px,5vw,54px) 7.5px;max-width:1170px;margin:0 auto;scrollbar-width:thin}
+.fw-gallery figure{flex:0 0 min(69%,420px);scroll-snap-align:start;margin:0}
+.fw-gallery figure:nth-child(2){margin-top:18px}
+.fw-gallery figure:nth-child(4){margin-top:18px}
+.fw-gallery img{width:100%;height:183px;object-fit:cover;display:block;border-radius:1.5px}
+.fw-gallery figcaption{display:flex;justify-content:space-between;gap:9px;padding-top:7.5px;font-size:10.5px;letter-spacing:.16em;opacity:.75}
+.fw-gallery a{color:inherit;text-decoration:none}
+@media (max-width:640px){.fw-gallery figure{flex-basis:78%}.fw-gallery img{height:150px}}
+
 /* prologue */
 .prologue{min-height:min(42vh,240px);padding:30px 18px;display:flex;align-items:center;justify-content:center;text-align:center}
 .prologue-text{font-family:var(--serif);font-size:clamp(15.8px,3.4vw,27px);font-weight:600;line-height:1.9;letter-spacing:.1em;max-width:22em}
@@ -375,7 +398,7 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
     <div class="hero-term">
       <button type="button" class="term-chip" id="termChip" aria-haspopup="dialog">
         <span class="t-name"><span id="termName">小雪</span></span><span class="t-fb" id="termFallback">示意图</span>
-        <span class="t-hou">当前节气 · <span id="termHou">虹藏不见</span></span>
+        <span class="t-hou"><span id="termOrd">第二十一节气</span> · 当前节气 · <span id="termHou">虹藏不见</span></span>
         <span class="t-dates" id="termDates">11月22日 – 12月7日</span>
         <span class="t-hint">点击预览二十四节气</span>
       </button>
@@ -466,7 +489,14 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
   </section>
 
   <!-- ======= ARCHIVE ======= -->
-  <section class="section" style="padding-top:0" aria-label="档案馆">
+  <section class="section" style="padding-top:0" aria-label="索引与画廊">
+{% assign nf = site.notes | where_exp: "n", "n.test != true" | where: "column", "food" | size %}{% assign pf = site.data.posts | where: "column", "food" | size %}{% assign nh = site.notes | where_exp: "n", "n.test != true" | where: "column", "home" | size %}{% assign ph = site.data.posts | where: "column", "home" | size %}{% assign nj = site.notes | where_exp: "n", "n.test != true" | where: "column", "journey" | size %}{% assign pj = site.data.posts | where: "column", "journey" | size %}
+<div class="fw-index"><div class="fi-head"><h2>栏目索引</h2><span class="en">Index of this journal</span></div>
+<ol class="fi-list"><li><a href="/food/"><span class="fi-no">01</span><span class="fi-name">治愈美食</span><span class="fi-count">共 {{ nf | plus: pf }} 篇</span></a></li><li><a href="/home/"><span class="fi-no">02</span><span class="fi-name">居家质感</span><span class="fi-count">共 {{ nh | plus: ph }} 篇</span></a></li><li><a href="/journey/"><span class="fi-no">03</span><span class="fi-name">远方风光</span><span class="fi-count">共 {{ nj | plus: pj }} 篇</span></a></li><li><a href="/picks/"><span class="fi-no">04</span><span class="fi-name">风物选物</span><span class="fi-count">共 5 件</span></a></li></ol></div>
+<div class="fw-gallery" aria-label="横向画廊"><figure><a href="/food/"><img src="/assets/img/food-02-1200.webp" alt="粗陶碗里盛着炖到入味的根茎菜，汤汁浓亮" loading="lazy" decoding="async"><figcaption><span>治愈美食</span><span>01</span></figcaption></a></figure><figure><a href="/home/"><img src="/assets/img/home-05-1200.webp" alt="棕色针织毯搭在沙发上，旁边放着一只马克杯" loading="lazy" decoding="async"><figcaption><span>居家质感</span><span>02</span></figcaption></a></figure><figure><a href="/journey/"><img src="/assets/img/legacy/journey-2.jpg" alt="青山脚下的白墙小院，门窗透着暖光，门前是石板铺地" loading="lazy" decoding="async"><figcaption><span>远方风光</span><span>03</span></figcaption></a></figure><figure><a href="/picks/"><img src="/assets/picks/salami.jpg" alt="一根裹着白霜的萨拉米放在木盘上，切面红白相间" loading="lazy" decoding="async"><figcaption><span>风物选物</span><span>04</span></figcaption></a></figure></div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="档案馆">
     <div class="sec-head"><span class="sec-no">其二</span><h2>档案馆</h2><span class="sec-en">Archive</span></div>
     <div class="arc-filters" role="group" aria-label="按栏目筛选档案馆"><button type="button" class="on" data-f="all">全部<span class="n"></span></button><button type="button" data-f="food">治愈美食<span class="n"></span></button><button type="button" data-f="home">居家质感<span class="n"></span></button><button type="button" data-f="journey">远方风光<span class="n"></span></button></div>
     <div class="archive-wrap">
@@ -685,6 +715,8 @@ function applyTerm(idx,hou){
   if(te){swapHero(te);preloadNeighbors(idx);}
   var tn=document.getElementById("termName"), th=document.getElementById("termHou");
   if(tn) tn.textContent=t.n; if(th) th.textContent=t.h[hou];
+  var to=document.getElementById("termOrd");
+  if(to){var ORD=["大寒", "立春", "雨水", "惊蛰", "春分", "清明", "谷雨", "立夏", "小满", "芒种", "夏至", "小暑", "大暑", "立秋", "处暑", "白露", "秋分", "寒露", "霜降", "立冬", "小雪", "大雪", "冬至", "小寒"];var CN=["一","二","三","四","五","六","七","八","九","十","十一","十二","十三","十四","十五","十六","十七","十八","十九","二十","二十一","二十二","二十三","二十四"];var oi=ORD.indexOf(t.n); if(oi>=0) to.textContent="第"+CN[oi]+"节气";}
   var td=document.getElementById("termDates"); if(td){var nx=TERMS[(idx+1)%TERMS.length]; td.textContent=t.m+"月"+t.d+"日 – "+nx.m+"月"+nx.d+"日";}
   var hse=document.getElementById("heroSeal"); if(hse) hse.textContent=t.n;
   var ft=document.getElementById("footTerm"), fh=document.getElementById("footHou");
