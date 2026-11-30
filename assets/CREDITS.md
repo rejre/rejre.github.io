@@ -209,3 +209,22 @@
 - food-07-1200.jpg（Pexels · Change C.C · 白瓷金边盖盅清汤）：新增用途——治愈美食栏目页整幅照片章。
 - home-07-1200.jpg（Pexels · kaboompics · 大理石花器与玻璃球灯边几）：新增用途——居家质感栏目页整幅照片章。
 - journey-01-1200.webp（Pexels · Beyzaa · 雾中山村）：新增用途——远方风光栏目页整幅照片章。
+
+
+## 批次 9 · WebP 转码（2026-11-30，gemini-round 批次5）
+以下图片另行生成 WebP 版本（含 800w 变体），与原 JPG 同源、同授权、台账对应不变；原图保留未删：
+- assets/picks/tekla-down-duvet.jpg → assets/picks/tekla-down-duvet.webp
+- assets/picks/baffle-box-duvet.jpg → assets/picks/baffle-box-duvet.webp
+- assets/picks/leaf-soap.jpg → assets/picks/leaf-soap.webp
+- assets/picks/harvest-organic-rice.jpg → assets/picks/harvest-organic-rice.webp
+- assets/picks/salami.jpg → assets/picks/salami.webp
+- assets/picks/salami-board.jpg → assets/picks/salami-board.webp
+- assets/img/legacy/food-1.jpg → assets/img/legacy/food-1.webp
+- assets/img/legacy/food-2.jpg → assets/img/legacy/food-2.webp
+- assets/img/legacy/food-3.jpg → assets/img/legacy/food-3.webp
+- assets/img/legacy/home-1.jpg → assets/img/legacy/home-1.webp
+- assets/img/legacy/home-2.jpg → assets/img/legacy/home-2.webp
+- assets/img/legacy/home-3.jpg → assets/img/legacy/home-3.webp
+- assets/img/legacy/journey-1.jpg → assets/img/legacy/journey-1.webp
+- assets/img/legacy/journey-2.jpg → assets/img/legacy/journey-2.webp
+- assets/img/legacy/journey-3.jpg → assets/img/legacy/journey-3.webp
