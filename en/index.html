@@ -162,6 +162,29 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .sec-head .sec-no{font-size:9.8px;letter-spacing:.3em;color:var(--season-accent)}
 .sec-head h2{font-family:var(--serif);font-size:clamp(15.8px,2.6vw,24.8px);font-weight:600;letter-spacing:.16em}
 .sec-head .sec-en{font-size:8.6px;letter-spacing:.32em;opacity:.5;text-transform:uppercase}
+
+/* ===== gemini-round 批次2：索引目录 + 横向画廊 ===== */
+.fw-index{max-width:1170px;margin:0 auto;padding:0 clamp(13.5px,5vw,54px)}
+.fw-index .fi-head{display:flex;align-items:baseline;gap:12px;margin-bottom:15px}
+.fw-index .fi-head h2{font-family:var(--serif);font-size:clamp(19px,3vw,27px);font-weight:600;letter-spacing:.14em}
+.fw-index .fi-head .en{font-size:9px;letter-spacing:.42em;opacity:.5;text-transform:uppercase}
+.fi-list{list-style:none;border-top:1px solid rgba(43,42,40,.14)}
+.fi-list li{border-bottom:1px solid rgba(43,42,40,.14)}
+.fi-list li:nth-child(even) a{padding-left:clamp(18px,4vw,45px)}
+.fi-list a{display:flex;align-items:baseline;gap:15px;padding:13.5px 3px;text-decoration:none;color:inherit;transition:padding-left .3s ease}
+.fi-list a:hover{padding-left:12px}
+.fi-list .fi-no{font-family:var(--serif);font-size:12px;opacity:.45;letter-spacing:.1em}
+.fi-list .fi-name{font-family:var(--serif);font-size:clamp(15px,2.4vw,19.5px);font-weight:600;letter-spacing:.18em}
+.fi-list .fi-count{margin-left:auto;font-size:10.5px;letter-spacing:.2em;opacity:.55;white-space:nowrap}
+.fw-gallery{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:19.5px clamp(13.5px,5vw,54px) 7.5px;max-width:1170px;margin:0 auto;scrollbar-width:thin}
+.fw-gallery figure{flex:0 0 min(69%,420px);scroll-snap-align:start;margin:0}
+.fw-gallery figure:nth-child(2){margin-top:18px}
+.fw-gallery figure:nth-child(4){margin-top:18px}
+.fw-gallery img{width:100%;height:183px;object-fit:cover;display:block;border-radius:1.5px}
+.fw-gallery figcaption{display:flex;justify-content:space-between;gap:9px;padding-top:7.5px;font-size:10.5px;letter-spacing:.16em;opacity:.75}
+.fw-gallery a{color:inherit;text-decoration:none}
+@media (max-width:640px){.fw-gallery figure{flex-basis:78%}.fw-gallery img{height:150px}}
+
 /* prologue */
 .prologue{min-height:min(42vh,240px);padding:30px 18px;display:flex;align-items:center;justify-content:center;text-align:center}
 .prologue-text{font-family:var(--serif);font-size:clamp(15.8px,3.4vw,27px);font-weight:600;line-height:1.9;letter-spacing:.1em;max-width:22em}
@@ -376,7 +399,7 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
     <div class="hero-term">
       <button type="button" class="term-chip" id="termChip" aria-haspopup="dialog">
         <span class="t-name"><span id="termName">Minor Snow</span></span><span class="t-fb" id="termFallback">Illustrative image</span>
-        <span class="t-hou">Current term · <span id="termHou">Rainbows disappear</span></span>
+        <span class="t-hou"><span id="termOrd">Term 21 of 24</span> · Current term · <span id="termHou">Rainbows disappear</span></span>
         <span class="t-dates" id="termDates">Nov 22 – Dec 7</span>
         <span class="t-hint">Tap to preview the 24 solar terms</span>
       </button>
@@ -466,7 +489,14 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
   </section>
 
   <!-- ======= ARCHIVE ======= -->
-  <section class="section" style="padding-top:0" aria-label="From the Archive">
+  <section class="section" style="padding-top:0" aria-label="Index and gallery">
+{% assign nf = site.notes | where_exp: "n", "n.test != true" | where: "column", "food" | size %}{% assign pf = site.data.posts | where: "column", "food" | size %}{% assign nh = site.notes | where_exp: "n", "n.test != true" | where: "column", "home" | size %}{% assign ph = site.data.posts | where: "column", "home" | size %}{% assign nj = site.notes | where_exp: "n", "n.test != true" | where: "column", "journey" | size %}{% assign pj = site.data.posts | where: "column", "journey" | size %}
+<div class="fw-index"><div class="fi-head"><h2>Index</h2><span class="en">Contents of this journal</span></div>
+<ol class="fi-list"><li><a href="/en/food/"><span class="fi-no">01</span><span class="fi-name">Healing Food</span><span class="fi-count">{{ nf | plus: pf }} pieces</span></a></li><li><a href="/en/home/"><span class="fi-no">02</span><span class="fi-name">Home &amp; Texture</span><span class="fi-count">{{ nh | plus: ph }} pieces</span></a></li><li><a href="/en/journey/"><span class="fi-no">03</span><span class="fi-name">Distant Views</span><span class="fi-count">{{ nj | plus: pj }} pieces</span></a></li><li><a href="/en/picks/"><span class="fi-no">04</span><span class="fi-name">Curated Picks</span><span class="fi-count">5 items</span></a></li></ol></div>
+<div class="fw-gallery" aria-label="Gallery"><figure><a href="/en/food/"><img src="/assets/img/food-02-1200.webp" alt="From the Healing Food column" loading="lazy" decoding="async"><figcaption><span>Healing Food</span><span>01</span></figcaption></a></figure><figure><a href="/en/home/"><img src="/assets/img/home-05-1200.webp" alt="A brown knit throw over a sofa, a mug beside it" loading="lazy" decoding="async"><figcaption><span>Home &amp; Texture</span><span>02</span></figcaption></a></figure><figure><a href="/en/journey/"><img src="/assets/img/legacy/journey-2.jpg" alt="A white-walled courtyard at the foot of green hills, warm light in the windows, stone paving at the door" loading="lazy" decoding="async"><figcaption><span>Distant Views</span><span>03</span></figcaption></a></figure><figure><a href="/en/picks/"><img src="/assets/picks/salami.jpg" alt="A white-bloom salami on a wooden board, its cut face marbled red and white" loading="lazy" decoding="async"><figcaption><span>Curated Picks</span><span>04</span></figcaption></a></figure></div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="From the Archive">
     <div class="sec-head"><span class="sec-no">Part II</span><h2>From the Archive</h2><span class="sec-en">Archive</span></div>
     <div class="arc-filters" role="group" aria-label="Filter the archive by column"><button type="button" class="on" data-f="all">All<span class="n"></span></button><button type="button" data-f="food">Healing Food<span class="n"></span></button><button type="button" data-f="home">Home &amp; Texture<span class="n"></span></button><button type="button" data-f="journey">Distant Views<span class="n"></span></button></div>
     <div class="archive-wrap">
@@ -687,6 +717,8 @@ function applyTerm(idx,hou){
   if(te){swapHero(te);preloadNeighbors(idx);}
   var tn=document.getElementById("termName"), th=document.getElementById("termHou");
   if(tn) tn.textContent=t.n; if(th) th.textContent=t.h[hou];
+  var to=document.getElementById("termOrd");
+  if(to){var ORD=["Major Cold", "Start of Spring", "Rain Water", "Awakening of Insects", "Spring Equinox", "Pure Brightness", "Grain Rain", "Start of Summer", "Grain Buds", "Grain in Ear", "Summer Solstice", "Minor Heat", "Major Heat", "Start of Autumn", "End of Heat", "White Dew", "Autumn Equinox", "Cold Dew", "Frost's Descent", "Start of Winter", "Minor Snow", "Major Snow", "Winter Solstice", "Minor Cold"];var oi=ORD.indexOf(t.n); if(oi>=0) to.textContent="Term "+(oi+1)+" of 24";}
   var td=document.getElementById("termDates"); if(td){var nx=TERMS[(idx+1)%TERMS.length]; td.textContent=MN[t.m]+" "+t.d+" – "+MN[nx.m]+" "+nx.d;}
   var hse=document.getElementById("heroSeal"); if(hse) hse.textContent=SEAL_ZH[t.n]||"";
   var ft=document.getElementById("footTerm"), fh=document.getElementById("footHou");
