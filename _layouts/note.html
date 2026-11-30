@@ -160,6 +160,14 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
 .art-body h2{font-family:var(--serif);font-size:16.5px;font-weight:600;letter-spacing:.1em;line-height:1.6;margin:2em 0 .7em}
 .art-body h3{font-family:var(--serif);font-size:14.2px;font-weight:600;letter-spacing:.08em;margin:1.7em 0 .6em}
 </style>
+
+<style>
+/* ===== gemini-round 批次4：动效与无障碍 ===== */
+:focus-visible{outline:2px solid #9C6B4E;outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到正文</a>
@@ -193,6 +201,8 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
   <p class="menu-foot">风物志 FENGWUZHI · 记录美好事物</p>
 </div>
 
+<style>#fwProgress{position:fixed;top:0;left:0;height:2px;width:0;background:#9C6B4E;z-index:60}@media (prefers-reduced-motion: reduce){#fwProgress{display:none}}</style>
+<div id="fwProgress" aria-hidden="true"></div>
 <main id="main">
   <article>
     <div class="article-wrap">
@@ -339,5 +349,6 @@ window.addEventListener("pageshow",function(){ink.classList.remove("go");});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "dd6babbbdf14475b8a5689d77e40e83f"}'></script>
+<script>(function(){var b=document.getElementById("fwProgress");if(!b)return;if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;function f(){var d=document.documentElement;var m=d.scrollHeight-d.clientHeight;b.style.width=(m>0?(d.scrollTop/m)*100:0)+"%";}addEventListener("scroll",f,{passive:true});f();})();</script>
 </body>
 </html>
