@@ -228,3 +228,8 @@
 - assets/img/legacy/journey-1.jpg → assets/img/legacy/journey-1.webp
 - assets/img/legacy/journey-2.jpg → assets/img/legacy/journey-2.webp
 - assets/img/legacy/journey-3.jpg → assets/img/legacy/journey-3.webp
+
+
+## 批次 10 · AShareChart 安卓版截图（2026-12-17）
+- 来源：站长供图（App 界面截图 10 张），自托管于 assets/uploads/asharechart-android-01~10-*.webp（720px 宽 WebP 转码，去除 EXIF）。
+- 用途：《AShareChart 安卓版：把看盘装进口袋》封面与正文配图；封面另入中英文首页风物选物栏目卡轮换池（POOLS.picks 首位）。

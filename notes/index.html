@@ -10,5 +10,5 @@ permalink: /notes/
 {% assign sorted = site.notes | sort: "date" | reverse %}
 {% for n in sorted %}
 <h3 style="margin-top:1.6em"><a href="{{ n.url }}">{{ n.title }}</a></h3>
-<p style="opacity:.72;font-size:.94em">{{ n.date | date: "%Y.%m.%d" }} · {% case n.column %}{% when 'food' %}治愈美食{% when 'home' %}居家质感{% else %}远方风光{% endcase %}</p>
+<p style="opacity:.72;font-size:.94em">{{ n.date | date: "%Y.%m.%d" }} · {% case n.column %}{% when 'food' %}治愈美食{% when 'home' %}居家质感{% when 'picks' %}风物选物{% else %}远方风光{% endcase %}</p>
 {% endfor %}
