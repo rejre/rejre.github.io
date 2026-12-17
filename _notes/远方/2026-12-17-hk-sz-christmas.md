@@ -6,6 +6,7 @@ cover: /assets/uploads/hk-sz-christmas-cover.jpg
 cover_alt: 香港时代广场圣诞装置，深绿圣诞树挂满金色球饰，木牌写着 Santa's Wonder Headquarters
 description: 圣诞季的香港与深圳：时代广场的金色圣诞树、绿皮叮叮车、阴天里的维港天际线，和深圳湾畔的春笋与另一棵圣诞树。两座城，同一个冬天。
 permalink: /notes/2026-12-17-hk-sz-christmas/
+place_season: 香港 · 深圳 / 大雪
 ---
 
 十二月走到下半程，香港和深圳一起换上了圣诞的装束。两座城隔着一条河，节日的颜色却很像：深绿的树、金色的球、暖黄的灯，落在玻璃幕墙和石材地面上。
