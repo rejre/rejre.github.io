@@ -209,7 +209,7 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
       {% if page.is_index %}<span class="chip">站长手记</span>{% else %}<span class="chip">{{ col_name }}</span>{% endif %}
       <h1>{{ page.title }}</h1>
       <div class="meta">{% if page.is_index %}站长手记 · 风物志{% else %}{{ page.date | date: "%Y.%m.%d" }} · 风物志{% endif %} · 当前节气 <span id="headTerm">小雪</span></div>
-{% unless page.is_index %}<dl class="fw-archive" aria-label="风物档案"><div class="fwa-head">风物档案 <span class="en">FENGWUZHI ARCHIVE</span></div><div class="fwa-row"><dt>栏目</dt><dd>{{ col_name }}</dd></div><div class="fwa-row"><dt>日期</dt><dd>{{ page.date | date: "%Y.%m.%d" }}</dd></div><div class="fwa-row"><dt>风物</dt><dd>{{ page.title }}</dd></div><div class="fwa-row"><dt>坐标 · 时令</dt><dd>待站长补写</dd></div></dl>{% endunless %}
+{% unless page.is_index %}<dl class="fw-archive" aria-label="风物档案"><div class="fwa-head">风物档案 <span class="en">FENGWUZHI ARCHIVE</span></div><div class="fwa-row"><dt>栏目</dt><dd>{{ col_name }}</dd></div><div class="fwa-row"><dt>日期</dt><dd>{{ page.date | date: "%Y.%m.%d" }}</dd></div><div class="fwa-row"><dt>风物</dt><dd>{{ page.title }}</dd></div><div class="fwa-row"><dt>坐标 · 时令</dt><dd>{{ page.place_season | default: "待站长补写" }}</dd></div></dl>{% endunless %}
     </div>
 
     <div class="art-body">
