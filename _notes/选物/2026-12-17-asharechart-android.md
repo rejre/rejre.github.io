@@ -1,15 +1,15 @@
 ---
-title: ChartGo 安卓版：把看盘装进口袋
+title: KlineGo 安卓版：把看盘装进口袋
 date: 2026-12-17 16:00:00 +0800
 column: picks
 cover: /assets/uploads/asharechart-android-01-cover-channel.webp
-cover_alt: ChartGo 安卓版 K 线图：下降通道、分界点 A、拐点线与单阳测顶标注，浅色界面
-description: ChartGo 安卓版介绍：自选、K 线与通道标注、指标、条件选股、价格警报、深浅双主题，只看盘、不下单；选股为未验名单，不构成投资建议。
+cover_alt: KlineGo 安卓版 K 线图：下降通道、分界点 A、拐点线与单阳测顶标注，浅色界面
+description: KlineGo 安卓版介绍：自选、K 线与通道标注、指标、条件选股、价格警报、深浅双主题，只看盘、不下单；选股为未验名单，不构成投资建议。
 permalink: /notes/2026-12-17-asharechart-android/
 ---
-ChartGo 安卓版是一款只看盘、不下单的 A 股看盘工具。打开就是自选与图表，底栏五件事分得清清楚楚：自选、图表、选股、警报、设置。它不接交易，不替任何人做决定，只把行情、图形和提醒安安稳稳放在手机里。
+KlineGo 安卓版是一款只看盘、不下单的 A 股看盘工具。打开就是自选与图表，底栏五件事分得清清楚楚：自选、图表、选股、警报、设置。它不接交易，不替任何人做决定，只把行情、图形和提醒安安稳稳放在手机里。
 
-> 本软件原名 AShareChart，2026 年 12 月 20 日起改名 ChartGo；功能与下载地址不变，下次打包起安装包文件名同步改名。
+> 本软件原名 AShareChart，2026 年 12 月 20 日起改名 KlineGo；功能与下载地址不变，下次打包起安装包文件名同步改名。
 
 ## 自选：一眼看清涨跌
 
@@ -59,6 +59,6 @@ K 线支持分时与 1 分到月线的多周期切换，也能自定义分钟周
 
 ## 下载
 
-安卓版安装包在 GitHub 发布页，始终取最新版：[下载 ChartGo 安卓版](https://github.com/rejre/AShareChart-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
+安卓版安装包在 GitHub 发布页，始终取最新版：[下载 KlineGo 安卓版](https://github.com/rejre/AShareChart-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
 
-最后把话说在前面：ChartGo 只看盘、不下单；选股结果是未验名单，不构成投资建议。图形和指标是看盘的工具，怎么判断、怎么做，始终是看盘人自己的事。
+最后把话说在前面：KlineGo 只看盘、不下单；选股结果是未验名单，不构成投资建议。图形和指标是看盘的工具，怎么判断、怎么做，始终是看盘人自己的事。
