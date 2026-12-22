@@ -2,8 +2,8 @@
 title: OxFlow：把下载收进一块玻璃里
 date: 2026-12-22 16:45:00 +0800
 column: picks
-cover: /assets/uploads/oxflow-panel-glass-20261222.jpg
-cover_alt: OxFlow 液态玻璃悬浮面板浮在蓝色桌面上：链接输入框、解析按钮与 2160p 到 360p 的画质选择，队列里有一条已完成
+cover: /assets/uploads/oxflow-cover-full-20261222.jpg
+cover_alt: OxFlow 液态玻璃悬浮面板全貌：解析结果、画质选择与下载队列，一条任务下载到 99.9%
 description: OxFlow 是 Mac 上的下载工具：⌘⇧O 唤出液态玻璃悬浮面板，粘贴链接、选画质、加入队列；最多 3 个任务同时下载，可暂停续传，直链文件也能下。免费下载。
 permalink: /notes/2026-12-22-oxflow-mac-downloader/
 place_season: 冬至
