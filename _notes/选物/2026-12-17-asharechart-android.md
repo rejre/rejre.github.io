@@ -61,4 +61,6 @@ K 线支持分时与 1 分到月线的多周期切换，也能自定义分钟周
 
 安卓版安装包在 GitHub 发布页，始终取最新版：[下载 KlineGo 安卓版](https://github.com/rejre/AShareChart-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
 
+GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
+
 最后把话说在前面：KlineGo 只看盘、不下单；选股结果是未验名单，不构成投资建议。图形和指标是看盘的工具，怎么判断、怎么做，始终是看盘人自己的事。
