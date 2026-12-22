@@ -2,8 +2,8 @@
 title: KlineGo Mac 版：把大盘的晴雨摊在桌面上
 date: 2026-12-22 19:20:00 +0800
 column: picks
-cover: /assets/uploads/klinego-mac-cover-20261222.jpg
-cover_alt: KlineGo Mac 版量化看板：大盘温度仪表停在 58，趋势强度、底顶结构、九转与时间窗口四条进度并排展开
+cover: /assets/uploads/klinego-mac-cover-kline-20261222.jpg
+cover_alt: KlineGo Mac 版 K 线主图：下降通道与分界点 A 标注，下方成交量、MACD 与 RSI，右侧自选股列表
 description: KlineGo Mac 版是 A 股看盘技术分析工具：自选与报价、K 线多周期、画线与通道、市场看板与晴雨温度，深浅双主题、中英文切换，自选与手机云同步。免费下载。
 permalink: /notes/2026-12-22-klinego-mac/
 place_season: 冬至
@@ -16,11 +16,13 @@ place_season: 冬至
 
 ![KlineGo Mac 版市场看板：今日要点、四大指数卡片与情绪量能区，覆盖 5581 只股票](/assets/uploads/klinego-mac-market-20261222.jpg)
 
+![KlineGo Mac 版市场看板下半：情绪温度 58、成交额与量能、涨跌分布与赚钱效应](/assets/uploads/klinego-mac-sentiment-20261222.jpg)
+
 ## 晴雨：给大盘量个体温
 
 量化看板顶上是「晴雨」：一支弧形温度仪表把大盘温度读成一个数，旁边并排四条进度——趋势强度、底顶结构、九转、时间窗口，每条都标着起点和当前状态，不用猜。下方是仓位档参考：防守、均衡、进攻三段，哪一段亮着，一目了然。想看单只股票，把代码填进去，温度就换成个股口径；点「初始化」又回到上证。
 
-![KlineGo Mac 版市场看板下半：情绪温度 58、成交额与量能、涨跌分布与赚钱效应](/assets/uploads/klinego-mac-sentiment-20261222.jpg)
+![KlineGo Mac 版晴雨：大盘温度仪表停在 58，趋势强度、底顶结构、九转与时间窗口四条进度并排，仓位档在均衡段](/assets/uploads/klinego-mac-barometer-20261222.jpg)
 
 ## 看盘本行，一样不少
 
