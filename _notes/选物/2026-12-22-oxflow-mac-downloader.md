@@ -35,4 +35,6 @@ OxFlow 的主界面是一块液态玻璃悬浮面板，按 ⌘⇧O 唤出，用�
 
 现行版本 v2.3.3，Mac 版安装包在 GitHub 发布页，免费下载：[下载 OxFlow v2.3.3](https://github.com/rejre/OxFlow/releases/tag/v2.3.3)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 OxFlow 选「打开」。
 
+GitHub 项目地址：[https://github.com/rejre/OxFlow](https://github.com/rejre/OxFlow)，点开即可查看项目与最新发布。
+
 最后提醒一句：请只下载你有权保存的内容，下载内容仅供个人学习使用，尊重原作者的版权。
