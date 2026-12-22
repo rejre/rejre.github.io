@@ -32,4 +32,6 @@ place_season: 冬至
 
 Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Releases/releases/tag/mac-v1.0.0)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
 
+GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
+
 最后说明一句：KlineGo 只看盘、不下单；晴雨与温度是看图参考工具，未经验证，不构成投资建议。
