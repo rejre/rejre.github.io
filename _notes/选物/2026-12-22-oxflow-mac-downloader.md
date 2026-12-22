@@ -2,8 +2,8 @@
 title: OxFlow：把下载收进一块玻璃里
 date: 2026-12-22 16:45:00 +0800
 column: picks
-cover: /assets/uploads/oxflow-cover-panel-20261222.jpg
-cover_alt: OxFlow 液态玻璃悬浮面板：粘贴链接输入框、解析按钮与 2160p 到 360p 的画质选择
+cover: /assets/uploads/oxflow-panel-glass-20261222.jpg
+cover_alt: OxFlow 液态玻璃悬浮面板浮在蓝色桌面上：链接输入框、解析按钮与 2160p 到 360p 的画质选择，队列里有一条已完成
 description: OxFlow 是 Mac 上的下载工具：⌘⇧O 唤出液态玻璃悬浮面板，粘贴链接、选画质、加入队列；最多 3 个任务同时下载，可暂停续传，直链文件也能下。免费下载。
 permalink: /notes/2026-12-22-oxflow-mac-downloader/
 place_season: 冬至
@@ -16,9 +16,13 @@ OxFlow 的主界面是一块液态玻璃悬浮面板，按 ⌘⇧O 唤出，用�
 
 支持 YouTube 等众多站点；有些站点需要先在浏览器里登录，面板里会有引导，跟着走即可，不用自己折腾配置。
 
+![粘贴链接解析后：视频封面与标题、画质选择与「立即下载」按钮，队列里已有暂停中的任务](/assets/uploads/oxflow-parse-quality-20261222.jpg)
+
 ## 队列：下到哪了，一眼看清
 
 下载队列最多 3 个任务同时进行。每一行都有自己的进度条，百分比、速度、剩余时间实时更新，看一眼就知道还要等多久。临时有事可以暂停，回来点继续，断点续传，不用从头下；就算退出软件，重新打开也会自动接上没下完的任务。不想下的，取消立刻生效，不拖泥带水。
+
+![下载队列：一条已完成、一条已暂停在 16.1%、一条下载到 99.9%，每行都有进度条、速度与剩余时间](/assets/uploads/oxflow-queue-20261222.jpg)
 
 ## 不只是视频：直链文件也能下
 
@@ -26,10 +30,9 @@ OxFlow 的主界面是一块液态玻璃悬浮面板，按 ⌘⇧O 唤出，用�
 
 设置里可以选界面语言、深浅主题；浏览器登录状态默认自动处理，免设置。下载目录、默认画质这些，一次设好，之后每次唤出面板就能直接下。
 
-![OxFlow 设置：深浅主题与浏览器登录状态自动处理，免设置](/assets/uploads/oxflow-settings-20261222.jpg)
 
 ## 下载
 
-现行版本 v2.3.2，Mac 版安装包在 GitHub 发布页，免费下载：[下载 OxFlow v2.3.2](https://github.com/rejre/OxFlow/releases/tag/v2.3.2)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 OxFlow 选「打开」。
+现行版本 v2.3.3，Mac 版安装包在 GitHub 发布页，免费下载：[下载 OxFlow v2.3.3](https://github.com/rejre/OxFlow/releases/tag/v2.3.3)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 OxFlow 选「打开」。
 
 最后提醒一句：请只下载你有权保存的内容，下载内容仅供个人学习使用，尊重原作者的版权。
