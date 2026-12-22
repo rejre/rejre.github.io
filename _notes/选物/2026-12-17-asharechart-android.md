@@ -59,7 +59,7 @@ K 线支持分时与 1 分到月线的多周期切换，也能自定义分钟周
 
 ## 下载
 
-安卓版安装包在 GitHub 发布页，始终取最新版：[下载 KlineGo 安卓版](https://github.com/rejre/AShareChart-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
+安卓版安装包在 GitHub 发布页，始终取最新版：[下载 KlineGo 安卓版](https://github.com/rejre/KlineGo-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
 
 GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
 
