@@ -2,8 +2,8 @@
 title: Mac Cleaner：给 Mac 做一次有分寸的打扫
 date: 2026-12-23 18:45:00 +0800
 column: picks
-cover: /assets/uploads/mac-cleaner-cover-20261223.jpg
-cover_alt: Mac Cleaner 液态玻璃界面：左侧磁盘可用空间圆环与空间进度条，右侧扫描出的应用残留、废纸篓与应用缓存分类
+cover: /assets/uploads/mac-cleaner-cover-20261223b.jpg
+cover_alt: Mac Cleaner 液态玻璃主界面：左侧磁盘可用空间圆环与空间进度条，右侧一键扫描、勾选清理
 description: Mac Cleaner 是 Mac 上的清理工具：液态玻璃界面，一键扫描出应用残留、缓存与大文件，逐项勾选确认后才删；空间占比一目了然。免费下载。
 permalink: /notes/2026-12-23-mac-cleaner/
 place_season: 冬至
@@ -16,7 +16,9 @@ Mac 用久了，空间总是悄悄被吃掉：卸掉的应用留下一堆残留�
 
 扫描一共十一类：应用缓存、浏览器缓存、开发缓存、日志与报告、旧安装包、应用残留、备份与大块占用、废纸篓、大文件清单等。每类都标着风险等级——安全、谨慎、手动确认——安全项默认勾选，谨慎项要你自己点头。删除默认进废纸篓，可恢复；只有清空废纸篓是永久删除，确认框里会再提醒一次。
 
-![空间占比：系统与其它、应用、文稿与下载、缓存与残留、可用空间，各占多少一目了然](/assets/uploads/mac-cleaner-space-20261223.jpg)
+![扫描结果：应用残留按应用分组，应用缓存、废纸篓、系统级空间分类勾选](/assets/uploads/mac-cleaner-scan-20261223.jpg)
+
+![空间占比：系统与其它、应用、文稿与下载、缓存与残留、可用空间，各占多少一目了然](/assets/uploads/mac-cleaner-space-20261223b.jpg)
 
 ## 空间花在哪，一张图说清
 
