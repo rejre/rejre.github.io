@@ -26,6 +26,10 @@ Mac 用久了，空间总是悄悄被吃掉：卸掉的应用留下一堆残留�
 
 界面是液态玻璃质感，磨砂浓度可以在设置里自己调，从真透明到最实。基本清理不用任何设置，打开扫描就能清；只有清系统级空间这类深层清理，才需要按引导开一次权限，软件里一页说清，也可以跳过。
 
+## 视频实测
+
+<iframe src="https://www.youtube.com/embed/8M0iS0jrfsk" title="Mac 空间不够？先清软件残留｜Mac Cleaner 液态玻璃版实测" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px" allowfullscreen loading="lazy"></iframe>
+
 ## 下载
 
 现行版本 v3.0.0，Mac 版免费下载：[GitHub 下载最新版](https://github.com/rejre/-MacCleaner/releases/latest)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 MacCleaner 选「打开」。
