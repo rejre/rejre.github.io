@@ -32,7 +32,7 @@ Mac 用久了，空间总是悄悄被吃掉：卸掉的应用留下一堆残留�
 
 ## 下载
 
-现行版本 v3.0.0，Mac 版免费下载：[GitHub 下载最新版](https://github.com/rejre/-MacCleaner/releases/latest)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 MacCleaner 选「打开」。
+现行版本 v3.0.0，Mac 版免费下载：[GitHub 下载最新版](https://github.com/rejre/-MacCleaner/releases/latest)，也可以在 [Uptodown 下载 Mac Cleaner](https://mac-cleaner.en.uptodown.com/mac)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 MacCleaner 选「打开」。
 
 GitHub 项目地址：[https://github.com/rejre/-MacCleaner](https://github.com/rejre/-MacCleaner)，点开即可查看项目与最新发布。
 
