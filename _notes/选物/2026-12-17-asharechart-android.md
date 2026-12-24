@@ -64,3 +64,13 @@ K 线支持分时与 1 分到月线的多周期切换，也能自定义分钟周
 GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
 
 最后把话说在前面：KlineGo 只看盘、不下单；选股结果是未验名单，不构成投资建议。图形和指标是看盘的工具，怎么判断、怎么做，始终是看盘人自己的事。
+
+## 纯净软件家族
+
+**纯净、无广告、不偷数据、装上就能用。** 同一家族的另外几款软件也一样：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮。
+
+- [KlineGo Mac 版：把大盘的晴雨摊在桌面上](/notes/2026-12-22-klinego-mac/) — 大屏看盘，自选与手机云同步；[免费下载](https://github.com/rejre/KlineGo-Releases)。
+- [OxFlow：把下载收进一块玻璃里](/notes/2026-12-22-oxflow-mac-downloader/) — Mac 悬浮玻璃下载面板，粘贴链接选画质，视频与直链文件都能下；[免费下载](https://github.com/rejre/OxFlow/releases/latest)。
+- [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
+
+更多软件与好物见[选物栏目](/picks/)。
