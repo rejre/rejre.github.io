@@ -38,3 +38,13 @@ OxFlow 的主界面是一块液态玻璃悬浮面板，按 ⌘⇧O 唤出，用�
 GitHub 项目地址：[https://github.com/rejre/OxFlow](https://github.com/rejre/OxFlow)，点开即可查看项目与最新发布。
 
 最后提醒一句：请只下载你有权保存的内容，下载内容仅供个人学习使用，尊重原作者的版权。
+
+## 纯净软件家族
+
+**纯净、无广告、不偷数据、装上就能用。** 同一家族的另外几款软件也一样：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮。
+
+- [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，只看盘、不下单；[免费下载](https://github.com/rejre/KlineGo-Releases)。
+- [KlineGo Mac 版：把大盘的晴雨摊在桌面上](/notes/2026-12-22-klinego-mac/) — 大屏看盘，自选与手机云同步；[免费下载](https://github.com/rejre/KlineGo-Releases)。
+- [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
+
+更多软件与好物见[选物栏目](/picks/)。
