@@ -67,7 +67,7 @@ GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github
 
 ## 纯净软件家族
 
-**纯净、无广告、不偷数据、装上就能用。** 同一家族的另外几款软件也一样：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮。
+**纯净、无广告、不偷数据、装上就能用。** 同一家族的另外几款软件也一样：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮。数据口径如实说：KlineGo 仅匿名统计设备数与版本，不采集个人与持仓数据。
 
 - [KlineGo Mac 版：把大盘的晴雨摊在桌面上](/notes/2026-12-22-klinego-mac/) — 大屏看盘，自选与手机云同步；[免费下载](https://github.com/rejre/KlineGo-Releases)。
 - [OxFlow：把下载收进一块玻璃里](/notes/2026-12-22-oxflow-mac-downloader/) — Mac 悬浮玻璃下载面板，粘贴链接选画质，视频与直链文件都能下；[免费下载](https://github.com/rejre/OxFlow/releases/latest)。
