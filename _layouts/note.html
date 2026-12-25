@@ -88,6 +88,15 @@ button{font-family:inherit;background:none;border:none;color:inherit}
 .art-body figcaption{font-size:9.8px;opacity:.55;letter-spacing:.1em;margin-top:7.5px;text-align:center}
 .reveal-img{clip-path:inset(0 0 0 0)}
 .art-end{max-width:495px;margin:0 auto;padding:10.5px 16.5px 0;text-align:center;font-family:var(--serif);letter-spacing:.5em;opacity:.4}
+.art-end .fw-like{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.45em;min-width:96px;min-height:44px;padding:10px 18px;font-family:var(--serif);font-size:15px;letter-spacing:.35em;color:rgba(43,42,40,.55);cursor:pointer;border-radius:999px;transition:color .25s,background-color .25s,transform .15s;-webkit-tap-highlight-color:transparent}
+.art-end .fw-like:hover{color:var(--ink);background:rgba(43,42,40,.05)}
+.art-end .fw-like:active{transform:scale(.96)}
+.art-end .fw-like.liked{color:#B8432F;font-weight:700}
+.art-end .fw-like-count{letter-spacing:.05em;font-size:13px}
+.art-end .fw-like-plus{position:absolute;top:2px;right:8px;font-size:12px;font-weight:700;letter-spacing:0;color:#B8432F;opacity:0;pointer-events:none}
+.art-end .fw-like.pop .fw-like-plus{animation:fw-like-pop .8s ease-out}
+@keyframes fw-like-pop{0%{opacity:0;transform:translateY(6px)}25%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.art-end .fw-like.pop .fw-like-plus{animation:none}}
 /* related / next */
 .related{max-width:825px;margin:0 auto;padding:clamp(37.5px,8vh,60px) clamp(13.5px,5vw,54px) 0}
 .rel-head{display:flex;align-items:baseline;gap:15px;margin-bottom:22.5px}
@@ -219,7 +228,7 @@ footer h4{font-size:9.8px;letter-spacing:.3em;margin-bottom:12px;color:var(--sea
       {% if page.cover %}<img class="post-img" src="{{ page.cover }}" alt="{{ page.cover_alt | default: page.title }}" loading="lazy">{% endif %}
       {{ content }}
     </div>
-    <p class="art-end" aria-hidden="true">· 完 ·</p>
+    {% if page.is_index %}<p class="art-end" aria-hidden="true">· 完 ·</p>{% else %}<p class="art-end"><button class="fw-like" id="fwLike" type="button" aria-pressed="false" aria-label="给这篇文章点赞"><span aria-hidden="true">·</span><span>赞</span><span class="fw-like-count" id="fwLikeCount"></span><span aria-hidden="true">·</span><span class="fw-like-plus" aria-hidden="true">+1</span></button></p>{% endif %}
   </article>
 
 {% assign rel_items = "" | split: "" %}
@@ -353,5 +362,48 @@ window.addEventListener("pageshow",function(){ink.classList.remove("go");});
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "dd6babbbdf14475b8a5689d77e40e83f"}'></script>
 <script>(function(){var b=document.getElementById("fwProgress");if(!b)return;if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;function f(){var d=document.documentElement;var m=d.scrollHeight-d.clientHeight;b.style.width=(m>0?(d.scrollTop/m)*100:0)+"%";}addEventListener("scroll",f,{passive:true});f();})();</script>
+<script>
+(function(){
+  var btn=document.getElementById("fwLike"); if(!btn) return;
+  var countEl=document.getElementById("fwLikeCount");
+  var parts=window.location.pathname.split("/").filter(Boolean);
+  var slug=parts.length?parts[parts.length-1]:"";
+  if(!/^[a-z0-9][a-z0-9\-]{0,119}$/.test(slug)) return;
+  var API="https://fengwuzhi-likes.tianweiry.workers.dev/like";
+  var likedKey="fw-liked:"+slug;
+  var liked=false, count=null, busy=false;
+  try{ liked=localStorage.getItem(likedKey)==="1"; }catch(e){}
+  function device(){
+    try{
+      var d=localStorage.getItem("fw-like-device");
+      if(!d){ d=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():"d"+Date.now().toString(36)+Math.random().toString(36).slice(2,14); localStorage.setItem("fw-like-device",d); }
+      return d;
+    }catch(e){ return "d"+Math.random().toString(36).slice(2,18); }
+  }
+  function render(){
+    btn.classList.toggle("liked",liked);
+    btn.setAttribute("aria-pressed",liked?"true":"false");
+    btn.setAttribute("aria-label",liked?"已赞，点按取消":"给这篇文章点赞");
+    countEl.textContent=(count!==null&&count>0)?String(count):"";
+  }
+  render();
+  fetch(API+"?slug="+encodeURIComponent(slug)).then(function(r){return r.ok?r.json():null;}).then(function(j){
+    if(j&&typeof j.count==="number"){ count=j.count; if(liked&&count<1)count=1; render(); }
+  }).catch(function(){});
+  btn.addEventListener("click",function(){
+    if(busy) return; busy=true;
+    liked=!liked;
+    if(count===null) count=liked?1:0; else count=Math.max(0,count+(liked?1:-1));
+    try{ if(liked)localStorage.setItem(likedKey,"1"); else localStorage.removeItem(likedKey); }catch(e){}
+    render();
+    if(liked){ btn.classList.remove("pop"); void btn.offsetWidth; btn.classList.add("pop"); }
+    fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({slug:slug,device:device(),action:liked?"like":"unlike"})})
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(j){ if(j&&typeof j.count==="number"){ count=j.count; if(typeof j.liked==="boolean")liked=j.liked; render(); } })
+      .catch(function(){})
+      .then(function(){ setTimeout(function(){busy=false;},400); });
+  });
+})();
+</script>
 </body>
 </html>
