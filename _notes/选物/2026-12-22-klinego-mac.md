@@ -30,17 +30,17 @@ place_season: 冬至
 
 ## 下载
 
-Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Releases/releases/tag/mac-v1.0.0)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
+Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
 
-GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
+GitHub 项目地址：[https://github.com/rejre/KlineGo-Mac](https://github.com/rejre/KlineGo-Mac)，点开即可查看项目与最新发布。
 
-最后说明一句：KlineGo 只看盘、不下单；晴雨与温度是看图参考工具，未经验证，不构成投资建议。
+最后说明一句：KlineGo 晴雨与温度是看图参考工具，未经验证，不构成投资建议。
 
 ## 纯净软件家族
 
 **纯净、无广告、装上就能用。** 同一家族的另外几款软件也一样：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮。
 
-- [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，只看盘、不下单；[免费下载](https://github.com/rejre/KlineGo-Releases)。
+- [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，[免费下载](https://github.com/rejre/KlineGo-Releases)。
 - [OxFlow：把下载收进一块玻璃里](/notes/2026-12-22-oxflow-mac-downloader/) — Mac 悬浮玻璃下载面板，粘贴链接选画质，视频与直链文件都能下；[免费下载](https://github.com/rejre/OxFlow/releases/latest)。
 - [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
 
