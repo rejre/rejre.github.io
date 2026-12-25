@@ -12,9 +12,9 @@ place_season: 冬至
 
 ## 市场看板：一眼看清今天的盘面
 
-打开市场看板，今日要点先摆在最上面：下跌家数占优还是上涨家数占优，涨停多少、炸板多少、跌停多少，成交额到了什么量级。往下是上证、深成、创业板、科创 50 四张指数卡，再往下是情绪温度、成交额与量能、涨跌分布和赚钱效应——涨跌家数、涨停结构、成交额，一页看完。
+打开市场看板，今日要点先摆在最上面：下跌家数占优还是上涨家数占优，涨停多少、炸板多少、跌停多少，成交额到了什么量级。往下是上证、深成、创业板、科创 50 四张指数卡，每张带近 30 日走势小图；再往下是情绪温度、成交额与量能、涨跌分布和赚钱效应——涨跌家数、涨停结构、成交额，一页看完。
 
-![KlineGo Mac 版市场看板：今日要点、四大指数卡片与情绪量能区，覆盖 5581 只股票](/assets/uploads/klinego-mac-market-20261222.jpg)
+![KlineGo Mac 版市场看板：今日要点、四大指数卡片带近 30 日走势小图、情绪温度与成交额，覆盖 5582 只股票](/assets/uploads/klinego-mac-market-20261226.jpg)
 
 ![KlineGo Mac 版市场看板下半：情绪温度 58、成交额与量能、涨跌分布与赚钱效应](/assets/uploads/klinego-mac-sentiment-20261222.jpg)
 
@@ -26,13 +26,13 @@ place_season: 冬至
 
 ## 看盘本行，一样不少
 
-自选与报价、K 线多周期（分时、日线、周线、月线），画线工具与通道随手标注，MACD 等常用指标齐备；全球主要指数也在同一处。界面深浅双主题，中英文一键切换；自选股与手机端云同步，路上在手机上加的，回到桌面就在列表里。手机版的样子，可以看[安卓版那篇](/notes/2026-12-17-asharechart-android/)。
+自选与报价、K 线多周期（分时、日线、周线、月线），画线工具与通道随手标注，MACD 等常用指标齐备；个股评估与交易计划面板可自由拖动、位置记住，全球主要指数也在同一处。界面深浅双主题，中英文一键切换；自选股与手机端云同步，路上在手机上加的，回到桌面就在列表里。手机版的样子，可以看[安卓版那篇](/notes/2026-12-17-asharechart-android/)。
 
 ## 下载
 
-Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
+Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Releases/releases)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
 
-GitHub 项目地址：[https://github.com/rejre/KlineGo-Mac](https://github.com/rejre/KlineGo-Mac)，点开即可查看项目与最新发布。
+GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
 
 最后说明一句：KlineGo 晴雨与温度是看图参考工具，未经验证，不构成投资建议。
 
