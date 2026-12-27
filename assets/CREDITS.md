@@ -233,3 +233,8 @@
 ## 批次 10 · AShareChart 安卓版截图（2026-12-17）
 - 来源：站长供图（App 界面截图 10 张），自托管于 assets/uploads/asharechart-android-01~10-*.webp（720px 宽 WebP 转码，去除 EXIF）。
 - 用途：《AShareChart 安卓版：把看盘装进口袋》封面与正文配图；封面另入中英文首页风物选物栏目卡轮换池（POOLS.picks 首位）。
+
+## 批次 11 · OxFlow 安卓版真机截图（2026-12-28）
+- 来源：站长本人 Pixel 真机截图 2 张，去除 EXIF 后自托管。
+- assets/uploads/oxflow-android-home-20261228.jpg（站长本人截图 · OxFlow 安卓版首页选格式）：选物页卡封面、首页精选与档案馆卡、正文配图、首页选物轮换池首位。
+- assets/uploads/oxflow-android-done-20261228.jpg（站长本人截图 · OxFlow 安卓版下载完成页）：正文配图。
