@@ -8,6 +8,9 @@ description: Mac Cleaner 是 Mac 上的清理工具：液态玻璃界面，一�
 permalink: /notes/2026-12-23-mac-cleaner/
 place_season: 冬至
 ---
+
+**免费下载：[下载 Mac Cleaner](https://github.com/rejre/-MacCleaner/releases/latest)**，纯净、无广告、装上就能用。
+
 Mac 用久了，空间总是悄悄被吃掉：卸掉的应用留下一堆残留，缓存越攒越多，下载文件夹里躺着几个月前的安装包。Mac Cleaner 是为 Mac 做的一款清理工具，思路很克制——先扫描出清单和大小，逐项勾选确认了才删，不搞一键全删的惊吓。
 
 ## 残留，按应用分组看清
@@ -45,5 +48,7 @@ GitHub 项目地址：[https://github.com/rejre/-MacCleaner](https://github.com/
 - [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，[免费下载](https://github.com/rejre/KlineGo-Releases)。
 - [KlineGo Mac 版：把大盘的晴雨摊在桌面上](/notes/2026-12-22-klinego-mac/) — 大屏看盘，自选与手机云同步；[免费下载](https://github.com/rejre/KlineGo-Mac)。
 - [OxFlow：把下载收进一块玻璃里](/notes/2026-12-22-oxflow-mac-downloader/) — Mac 悬浮玻璃下载面板，粘贴链接选画质，视频与直链文件都能下；[免费下载](https://github.com/rejre/OxFlow/releases/latest)。
+
+- [风物志影音：把一支视频的五步，收进一个软件里](/notes/2026-12-27-fengwuzhi-studio/) — Mac 视频制作，五步出片，本地克隆配音；[免费下载](https://github.com/rejre/FengwuzhiStudio/releases/latest)。
 
 更多软件与好物见[选物栏目](/picks/)。

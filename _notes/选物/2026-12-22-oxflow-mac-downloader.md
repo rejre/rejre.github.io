@@ -8,6 +8,9 @@ description: OxFlow 是 Mac 上的下载工具：⌘⇧O 唤出液态玻璃悬�
 permalink: /notes/2026-12-22-oxflow-mac-downloader/
 place_season: 冬至
 ---
+
+**免费下载：[下载 OxFlow](https://github.com/rejre/OxFlow/releases/latest)**，纯净、无广告、装上就能用。
+
 下载这件事，常常毁在「等」上：链接复制好了，软件还没打开；下到一半关了机，回来又要从头来。OxFlow 是为 Mac 做的一款下载工具，思路很简单——把下载收进一块随时能唤出的玻璃面板里，粘贴、选好、放进队列，剩下的交给它慢慢下。
 
 ## 一块浮在桌面上的玻璃
@@ -46,5 +49,7 @@ GitHub 项目地址：[https://github.com/rejre/OxFlow](https://github.com/rejre
 - [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，[免费下载](https://github.com/rejre/KlineGo-Releases)。
 - [KlineGo Mac 版：把大盘的晴雨摊在桌面上](/notes/2026-12-22-klinego-mac/) — 大屏看盘，自选与手机云同步；[免费下载](https://github.com/rejre/KlineGo-Mac)。
 - [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
+
+- [风物志影音：把一支视频的五步，收进一个软件里](/notes/2026-12-27-fengwuzhi-studio/) — Mac 视频制作，五步出片，本地克隆配音；[免费下载](https://github.com/rejre/FengwuzhiStudio/releases/latest)。
 
 更多软件与好物见[选物栏目](/picks/)。

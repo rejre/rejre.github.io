@@ -4,9 +4,12 @@ date: 2026-12-17 16:00:00 +0800
 column: picks
 cover: /assets/uploads/asharechart-android-01-cover-channel.webp
 cover_alt: KlineGo 安卓版 K 线图：下降通道、分界点 A、拐点线与单阳测顶标注，浅色界面
-description: KlineGo 安卓版介绍：自选、K 线与通道标注、指标、条件选股、价格警报、深浅双主题，选股为未验名单，不构成投资建议。
+description: KlineGo 安卓版介绍：自选、K 线与通道标注、指标、条件选股、价格警报、深浅双主题，选股为未验名单，不构成投资建议。免费下载，不到 1MB，纯净无广告。
 permalink: /notes/2026-12-17-asharechart-android/
 ---
+
+**免费下载：[下载 KlineGo 安卓版（不到 1MB）](https://github.com/rejre/KlineGo-Releases/releases/latest)**，纯净、无广告、装上就能用。
+
 KlineGo 安卓版是一款 A 股看盘工具。打开就是自选与图表，底栏五件事分得清清楚楚：自选、图表、选股、警报、设置。它不接交易，不替任何人做决定，只把行情、图形和提醒安安稳稳放在手机里。
 
 > 本软件原名 AShareChart，2026 年 12 月 20 日起改名 KlineGo；功能与下载地址不变，下次打包起安装包文件名同步改名。
@@ -72,5 +75,7 @@ GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github
 - [KlineGo Mac 版：把大盘的晴雨摊在桌面上](/notes/2026-12-22-klinego-mac/) — 大屏看盘，自选与手机云同步；[免费下载](https://github.com/rejre/KlineGo-Mac)。
 - [OxFlow：把下载收进一块玻璃里](/notes/2026-12-22-oxflow-mac-downloader/) — Mac 悬浮玻璃下载面板，粘贴链接选画质，视频与直链文件都能下；[免费下载](https://github.com/rejre/OxFlow/releases/latest)。
 - [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
+
+- [风物志影音：把一支视频的五步，收进一个软件里](/notes/2026-12-27-fengwuzhi-studio/) — Mac 视频制作，五步出片，本地克隆配音；[免费下载](https://github.com/rejre/FengwuzhiStudio/releases/latest)。
 
 更多软件与好物见[选物栏目](/picks/)。

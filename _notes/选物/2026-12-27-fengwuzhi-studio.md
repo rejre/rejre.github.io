@@ -8,6 +8,9 @@ description: 风物志影音是 Mac 上的视频制作工具：填标题、逐�
 permalink: /notes/2026-12-27-fengwuzhi-studio/
 place_season: 冬至
 ---
+
+**免费下载：[下载风物志影音](https://github.com/rejre/FengwuzhiStudio/releases/latest)**，纯净、无广告、装上就能用。
+
 做一支讲解视频，最磨人的是来回倒腾：脚本在一个地方、配音在一个地方、素材在一个地方、剪辑又在一个地方。风物志影音把这件事收成五步：内容、每一幕、画面与声音、我的视频、更多工具，从左往右走完，点「生成视频」就出片。
 
 ## 每一幕：旁白、大字、素材

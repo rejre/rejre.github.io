@@ -8,6 +8,9 @@ description: KlineGo Mac 版是 A 股看盘技术分析工具：自选与报价�
 permalink: /notes/2026-12-22-klinego-mac/
 place_season: 冬至
 ---
+
+**免费下载：[下载 KlineGo Mac 版](https://github.com/rejre/KlineGo-Mac/releases/latest)**，纯净、无广告、装上就能用。
+
 看盘这件事，难的不是看到价格，而是把一整天的市场摊开看清：涨的多少、跌的多少，钱往哪里去，温度是冷是热。KlineGo Mac 版把这些都放在桌面上——大屏展开，一眼看全，不用在几个软件之间来回切换。
 
 ## 市场看板：一眼看清今天的盘面
@@ -30,9 +33,9 @@ place_season: 冬至
 
 ## 下载
 
-Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Releases/releases)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
+Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Mac/releases/latest)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
 
-GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
+GitHub 项目地址：[https://github.com/rejre/KlineGo-Mac](https://github.com/rejre/KlineGo-Mac)，点开即可查看项目与最新发布。
 
 最后说明一句：KlineGo 晴雨与温度是看图参考工具，未经验证，不构成投资建议。
 
@@ -40,8 +43,10 @@ GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github
 
 **纯净、无广告、装上就能用。** 同一家族的另外几款软件也一样：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮。
 
-- [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，[免费下载](https://github.com/rejre/KlineGo-Releases)。
+- [KlineGo 安卓版：把看盘装进口袋](/notes/2026-12-17-asharechart-android/) — A 股看盘技术分析工具，[免费下载](https://github.com/rejre/KlineGo-Releases/releases/latest)。
 - [OxFlow：把下载收进一块玻璃里](/notes/2026-12-22-oxflow-mac-downloader/) — Mac 悬浮玻璃下载面板，粘贴链接选画质，视频与直链文件都能下；[免费下载](https://github.com/rejre/OxFlow/releases/latest)。
 - [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
+
+- [风物志影音：把一支视频的五步，收进一个软件里](/notes/2026-12-27-fengwuzhi-studio/) — Mac 视频制作，五步出片，本地克隆配音；[免费下载](https://github.com/rejre/FengwuzhiStudio/releases/latest)。
 
 更多软件与好物见[选物栏目](/picks/)。
