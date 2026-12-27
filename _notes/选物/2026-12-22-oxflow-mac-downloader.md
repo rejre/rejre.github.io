@@ -42,7 +42,7 @@ GitHub 项目地址：[https://github.com/rejre/OxFlow](https://github.com/rejre
 
 ### 安卓版：开源发布
 
-OxFlow 安卓版 v1.0.7 已开源发布：粘贴链接即可解析下载，音视频可选，支持 YouTube/X/Instagram/TikTok/B站等主流站点，公开内容不用登录直接下载。安卓版以 GPL-3.0 开源；Mac 版为专有软件，免费下载。
+OxFlow 安卓版 v1.0.8 已开源发布：粘贴链接即可解析下载，音视频可选，支持 YouTube/X/Instagram/TikTok/B站等主流站点，公开内容不用登录直接下载。安卓版以 GPL-3.0 开源；Mac 版为专有软件，免费下载。
 
 安卓版安装包在 GitHub 发布页，始终取最新版：**[下载 OxFlow 安卓版](https://github.com/rejre/OxFlow-Android/releases/latest)**。下载 APK 后按系统提示安装即可。
 
