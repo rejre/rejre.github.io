@@ -5,7 +5,6 @@ column: picks
 cover: /assets/uploads/oxflow-android-home-20261228.jpg
 cover_alt: OxFlow 安卓版真机首页：顶部牛图标与名称，链接框下方最高、1080p、720p、480p、声音 MP3 五档格式
 description: OxFlow 安卓版 v1.1.1 发布：粘贴链接，首页先选最高、1080、720、480 或只下声音 MP3；下载目录自由选，默认存系统下载目录；队列可暂停续传，记录左划删除。Mac 版也在本文。免费下载。
-- 后台下载：切走或锁屏继续下，通知栏显进度，可暂停、继续、取消
 permalink: /notes/2026-12-22-oxflow-mac-downloader/
 place_season: 冬至
 ---
@@ -46,6 +45,7 @@ GitHub 项目地址：[https://github.com/rejre/OxFlow](https://github.com/rejre
 手机上也能下了。OxFlow 安卓版 v1.1.1 的用法还是简单：复制视频链接粘贴进来，首页先选格式——最高、1080p、720p、480p，或者只要声音 MP3——解析完点下载就行，不用进设置里找。
 
 顺手的地方都在明处：下载目录可以自己选，默认存系统下载目录；队列里进度、速度看得见，可以暂停再接着下；下载记录向左划就能删，也能一键清空，只删记录不删文件。被站点验证拦住时，在应用里登录一次，之后记住，不用反复登。支持 YouTube/X/Instagram/TikTok/B站等主流站点。
+- 后台下载：切走或锁屏继续下，通知栏显进度，可暂停、继续、取消
 
 ![OxFlow 安卓版真机完成页：1920p 视频与 MP3 两条任务完成，已存下载目录](/assets/uploads/oxflow-android-done-20261228.jpg)
 
