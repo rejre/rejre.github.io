@@ -47,3 +47,5 @@ GitHub 项目地址：[https://github.com/rejre/FengwuzhiStudio](https://github.
 - [Mac Cleaner：给 Mac 做一次有分寸的打扫](/notes/2026-12-23-mac-cleaner/) — 应用残留、缓存与大文件逐项确认再删；[免费下载](https://github.com/rejre/-MacCleaner/releases/latest)。
 
 更多软件与好物见[选物栏目](/picks/)。
+
+v1.19.0 新增板书模板，要点逐行写出、当前行高亮；画面不动会提醒，配音前先查读音。免费下载：[GitHub](https://github.com/rejre/FengwuzhiStudio/releases/latest)
