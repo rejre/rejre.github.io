@@ -1,15 +1,15 @@
 ---
-title: OxFlow 安卓版 v1.0.9：粘贴链接，首页选画质就能下
+title: OxFlow 安卓版 v1.1.0：粘贴链接，首页选画质就能下
 date: 2026-12-28 06:08:00 +0800
 column: picks
 cover: /assets/uploads/oxflow-android-home-20261228.jpg
 cover_alt: OxFlow 安卓版真机首页：顶部牛图标与名称，链接框下方最高、1080p、720p、480p、声音 MP3 五档格式
-description: OxFlow 安卓版 v1.0.9 发布：粘贴链接，首页先选最高、1080、720、480 或只下声音 MP3；下载目录自由选，默认存系统下载目录；队列可暂停续传，记录左划删除。Mac 版也在本文。免费下载。
+description: OxFlow 安卓版 v1.1.0 发布：粘贴链接，首页先选最高、1080、720、480 或只下声音 MP3；下载目录自由选，默认存系统下载目录；队列可暂停续传，记录左划删除。Mac 版也在本文。免费下载。
 permalink: /notes/2026-12-22-oxflow-mac-downloader/
 place_season: 冬至
 ---
 
-**安卓版 v1.0.9 免费下载：[下载 OxFlow 安卓版](https://github.com/rejre/OxFlow-Android/releases/latest)**；Mac 版：[下载 OxFlow Mac 版](https://github.com/rejre/OxFlow/releases/latest)。纯净、无广告、装上就能用。
+**安卓版 v1.1.0 免费下载：[下载 OxFlow 安卓版](https://github.com/rejre/OxFlow-Android/releases/latest)**；Mac 版：[下载 OxFlow Mac 版](https://github.com/rejre/OxFlow/releases/latest)。纯净、无广告、装上就能用。
 
 下载这件事，常常毁在「等」上：链接复制好了，软件还没打开；下到一半关了机，回来又要从头来。OxFlow 是为 Mac 做的一款下载工具，思路很简单——把下载收进一块随时能唤出的玻璃面板里，粘贴、选好、放进队列，剩下的交给它慢慢下。
 
@@ -40,15 +40,15 @@ OxFlow 的主界面是一块液态玻璃悬浮面板，按 ⌘⇧O 唤出，用�
 
 GitHub 项目地址：[https://github.com/rejre/OxFlow](https://github.com/rejre/OxFlow)，点开即可查看项目与最新发布。
 
-## 安卓版 v1.0.9 发布
+## 安卓版 v1.1.0 发布
 
-手机上也能下了。OxFlow 安卓版 v1.0.9 的用法还是简单：复制视频链接粘贴进来，首页先选格式——最高、1080p、720p、480p，或者只要声音 MP3——解析完点下载就行，不用进设置里找。
+手机上也能下了。OxFlow 安卓版 v1.1.0 的用法还是简单：复制视频链接粘贴进来，首页先选格式——最高、1080p、720p、480p，或者只要声音 MP3——解析完点下载就行，不用进设置里找。
 
 顺手的地方都在明处：下载目录可以自己选，默认存系统下载目录；队列里进度、速度看得见，可以暂停再接着下；下载记录向左划就能删，也能一键清空，只删记录不删文件。被站点验证拦住时，在应用里登录一次，之后记住，不用反复登。支持 YouTube/X/Instagram/TikTok/B站等主流站点。
 
 ![OxFlow 安卓版真机完成页：1920p 视频与 MP3 两条任务完成，已存下载目录](/assets/uploads/oxflow-android-done-20261228.jpg)
 
-安卓版安装包在 GitHub 发布页，始终取最新版：**[下载 OxFlow 安卓版 v1.0.9](https://github.com/rejre/OxFlow-Android/releases/latest)**。下载 APK 后按系统提示安装即可，系统提示允许安装未知应用时允许一次就好。安卓版以 GPL-3.0 开源；Mac 版为专有软件，免费下载。
+安卓版安装包在 GitHub 发布页，始终取最新版：**[下载 OxFlow 安卓版 v1.1.0](https://github.com/rejre/OxFlow-Android/releases/latest)**。下载 APK 后按系统提示安装即可，系统提示允许安装未知应用时允许一次就好。安卓版以 GPL-3.0 开源；Mac 版为专有软件，免费下载。
 
 GitHub 项目地址：[https://github.com/rejre/OxFlow-Android](https://github.com/rejre/OxFlow-Android)，点开即可查看源码与最新发布。
 
