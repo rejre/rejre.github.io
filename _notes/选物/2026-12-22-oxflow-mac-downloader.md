@@ -5,6 +5,7 @@ column: picks
 cover: /assets/uploads/oxflow-android-home-20261228.jpg
 cover_alt: OxFlow 安卓版真机首页：顶部牛图标与名称，链接框下方最高、1080p、720p、480p、声音 MP3 五档格式
 description: OxFlow 安卓版 v1.1.1 发布：粘贴链接，首页先选最高、1080、720、480 或只下声音 MP3；下载目录自由选，默认存系统下载目录；队列可暂停续传，记录左划删除。Mac 版也在本文。免费下载。
+- 后台下载：切走或锁屏继续下，通知栏显进度，可暂停、继续、取消
 permalink: /notes/2026-12-22-oxflow-mac-downloader/
 place_season: 冬至
 ---
