@@ -1,15 +1,15 @@
 ---
-title: KlineGo Mac 版：把大盘的晴雨摊在桌面上
+title: KlineGo Mac 版：A股K线看盘软件，把大盘的晴雨摊在桌面上
 date: 2026-12-22 19:20:00 +0800
 column: picks
 cover: /assets/uploads/klinego-mac-cover-kline-20261222.jpg
 cover_alt: KlineGo Mac 版 K 线主图：下降通道与分界点 A 标注，下方成交量、MACD 与 RSI，右侧自选股列表
-description: KlineGo Mac 版是 A 股看盘技术分析工具：自选与报价、K 线多周期、画线与通道、市场看板与晴雨温度，深浅双主题、中英文切换，自选与手机云同步。免费下载。
+description: KlineGo Mac 版是 A股K线看盘软件：自选与报价、K 线多周期、画线与通道、市场看板与晴雨温度，深浅双主题、中英文切换，自选与手机云同步。免费下载。
 permalink: /notes/2026-12-22-klinego-mac/
 place_season: 冬至
 ---
 
-**免费下载：[下载 KlineGo Mac 版](https://github.com/rejre/KlineGo-Mac/releases/latest)**，纯净、无广告、装上就能用。
+**免费下载：[下载 KlineGo Mac 版最新版 v1.0.3](https://github.com/rejre/KlineGo-Mac/releases/latest)**，纯净、无广告、装上就能用。
 
 看盘这件事，难的不是看到价格，而是把一整天的市场摊开看清：涨的多少、跌的多少，钱往哪里去，温度是冷是热。KlineGo Mac 版把这些都放在桌面上——大屏展开，一眼看全，不用在几个软件之间来回切换。
 
@@ -33,7 +33,7 @@ place_season: 冬至
 
 ## 下载
 
-Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载](https://github.com/rejre/KlineGo-Mac/releases/latest)，也可以从 [Uptodown](https://asharechart.en.uptodown.com/mac) 下载。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
+Mac 版免费下载，适用于 Apple 芯片 Mac（macOS 14 及以上）：[GitHub 发布页下载最新版 v1.0.3](https://github.com/rejre/KlineGo-Mac/releases/latest)。下载 DMG 后按提示拖进「应用程序」即可；首次打开若被系统拦截，右键点 KlineGo 选「打开」。
 
 GitHub 项目地址：[https://github.com/rejre/KlineGo-Mac](https://github.com/rejre/KlineGo-Mac)，点开即可查看项目与最新发布。
 
