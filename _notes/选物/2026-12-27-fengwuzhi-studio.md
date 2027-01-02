@@ -33,7 +33,7 @@ place_season: 冬至
 
 ## 下载
 
-新增尺度对比、地图缩放、剖面三个动画模板，横竖双画幅文字安全区自动检查。现行版本 v1.28.0，Mac 版免费下载：[GitHub 下载最新版](https://github.com/rejre/FengwuzhiStudio/releases/latest)。下载压缩包，解压后把「风物志影音.app」拖进「应用程序」即可；首次打开若被系统拦截，右键点应用选「打开」。要求 macOS 13 或更新。
+新增尺度对比、地图缩放、剖面三个动画模板，横竖双画幅文字安全区自动检查。现行版本 v1.30.0，Mac 版免费下载：[GitHub 下载最新版](https://github.com/rejre/FengwuzhiStudio/releases/latest)。下载压缩包，解压后把「风物志影音.app」拖进「应用程序」即可；首次打开若被系统拦截，右键点应用选「打开」。要求 macOS 13 或更新。
 
 GitHub 项目地址：[https://github.com/rejre/FengwuzhiStudio](https://github.com/rejre/FengwuzhiStudio)，点开即可查看项目与最新发布。
 
@@ -48,4 +48,4 @@ GitHub 项目地址：[https://github.com/rejre/FengwuzhiStudio](https://github.
 
 更多软件与好物见[选物栏目](/picks/)。
 
-v1.28.0 新增板书模板，要点逐行写出、当前行高亮；画面不动会提醒，配音前先查读音。免费下载：[GitHub](https://github.com/rejre/FengwuzhiStudio/releases/latest)
+v1.30.0 新增板书模板，要点逐行写出、当前行高亮；画面不动会提醒，配音前先查读音。免费下载：[GitHub](https://github.com/rejre/FengwuzhiStudio/releases/latest)
