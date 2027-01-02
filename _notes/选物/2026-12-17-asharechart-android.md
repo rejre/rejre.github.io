@@ -4,11 +4,11 @@ date: 2026-12-17 16:00:00 +0800
 column: picks
 cover: /assets/uploads/asharechart-android-01-cover-channel.webp
 cover_alt: KlineGo 安卓版 K 线图：下降通道、分界点 A、拐点线与单阳测顶标注，浅色界面
-description: KlineGo 是一款安卓 A股K线看盘软件：自选、K 线与通道画线、晴雨温度、苗头提醒、条件选股与定时选股、价格警报，深浅双主题。最新版 v0.7.30 免费下载，不到 1MB，纯净无广告。
+description: KlineGo 是一款安卓 A股K线看盘软件：自选、K 线与通道画线、晴雨温度、苗头提醒、条件选股与定时选股、价格警报，深浅双主题。最新版 v0.7.42 免费下载，不到 1MB，纯净无广告。
 permalink: /notes/2026-12-17-asharechart-android/
 ---
 
-**免费下载：[下载 KlineGo 安卓版最新版 v0.7.30（不到 1MB）](https://github.com/rejre/KlineGo-Releases/releases/latest)**，纯净、无广告、装上就能用。
+**免费下载：[下载 KlineGo 安卓版最新版 v0.7.42（不到 1MB）](https://github.com/rejre/KlineGo-Releases/releases/latest)**，纯净、无广告、装上就能用。
 
 KlineGo 安卓版是一款 A股K线看盘软件。打开就是自选与图表，底栏五件事分得清清楚楚：自选、图表、选股、警报、设置。它不接交易，不替任何人做决定，只把行情、图形和提醒安安稳稳放在手机里。
 
@@ -66,7 +66,7 @@ K 线支持分时与 1 分到月线的多周期切换，也能自定义分钟周
 
 ## 下载
 
-安卓版安装包在 GitHub 发布页，始终取最新版 v0.7.30：[下载 KlineGo 安卓版](https://github.com/rejre/KlineGo-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
+安卓版安装包在 GitHub 发布页，始终取最新版 v0.7.42：[下载 KlineGo 安卓版](https://github.com/rejre/KlineGo-Releases/releases/latest)。下载 APK 后按系统提示安装即可；App 内设置页也有「更新到最新版」，只在点开时才检查，不自动更新。
 
 GitHub 项目地址：[https://github.com/rejre/KlineGo-Releases](https://github.com/rejre/KlineGo-Releases)，点开即可查看项目与最新发布。
 
